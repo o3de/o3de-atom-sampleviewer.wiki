@@ -1,4 +1,4 @@
-# AlphaToCOverage
+# AlphaToCoverage
 
 # AsyncCompute
 
@@ -22,7 +22,7 @@
 
 # MultiThread
 
-# MultiViewportSwapchainComponent
+# MultiViewportSwapchainComp...
 
 # Queries
 
