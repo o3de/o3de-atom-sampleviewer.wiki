@@ -1,6 +1,6 @@
 # CPU Profiler
 
-**Version History**:
+******Version History******:
 v1.00 - Initial Documentation
 
 **Description**:
