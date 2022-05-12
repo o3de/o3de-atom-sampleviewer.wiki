@@ -64,6 +64,20 @@ The "Reveal Sidebar" button the top-left opens a sidebar that allows the materia
 <br/> 
 
 # Bloom
+**Description**  
+This example demonstrates the basic functionality of bloom post processing component.  
+
+**Debug Menu**  
+![Capturebsa](https://user-images.githubusercontent.com/79114701/168172818-81b25956-7bed-4a3f-a366-1f45484b24d5.png)  
+<br/>
+**Test Cases**  
+Bloom disabled:  
+![Capturebs](https://user-images.githubusercontent.com/79114701/168174004-5f2ae24e-6c29-46e2-993b-3fb087940f30.PNG)  
+<br/>
+Bloom enabled:
+![Capturebs2](https://user-images.githubusercontent.com/79114701/168174097-612db8f8-eba6-40cd-b122-c694c11e0b7f.PNG)  
+<br/>
+
 
 # Checkerboard
 
