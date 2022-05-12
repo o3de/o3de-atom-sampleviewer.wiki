@@ -82,14 +82,17 @@ Bloom enabled:
 # Checkerboard
 **Description**  
 The RPI Checkerboard example is for demonstrating how to setup passes for a checkerboard render pipeline. The sample doesn't have the best quality the checkerboard rendering can achieve.  
+<br/>
+**Screenshot**
+<br/>
+![image2020-8-31_16-53-59](https://user-images.githubusercontent.com/79114701/168175485-5b5de283-fafd-47f9-9f1c-bdf29f2d2d34.png)
+<br/>  
 The checkerboard render pipeline was modified from MainPipeline with several changes:  
 * The raster passes which output multi-sample render targets, such as ForwardMSAA and DepthMSAA, are replaced by the passes which creates two attachment images which one for even frame and another one for odd frame.  
 * A customized raster pass called CheckerboardPass was added to have the ability to maintain two render targets for one pass attachment and switch them between frames.  
-* There is a new customized checkerboard resolve pass (a compute pass) and it resolves render targets which come from both current frame and last frame.  
-<br/>
-**Screenshots**  
-![image2020-8-31_16-53-59](https://user-images.githubusercontent.com/79114701/168174593-938d715a-8b03-47bc-aad5-afb5c1edbc23.png)  
-<br/>
+* There is a new customized checkerboard resolve pass (a compute pass) and it resolves render targets which come from both current frame and last frame.    
+<br/>  
+
 
 
 # DepthOfField
