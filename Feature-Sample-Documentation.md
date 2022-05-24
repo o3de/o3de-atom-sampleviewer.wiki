@@ -107,6 +107,7 @@ NW: Will add this info later, after I get all the other pages in.
 <br/>
 _**Enable Debug Color**_  
 Enable coloring to see Depth of Field level. Allows to visualize the position of elements of the scene versus relative to the focus point.  
+<br/>
 Red - Back large blur  
 Orange - Back middle blur  
 Yellow - Back small blur  
