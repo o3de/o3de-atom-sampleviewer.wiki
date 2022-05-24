@@ -406,14 +406,107 @@ It was not checked the other platform yet like macOS, iOS, or Android.
 
 
 # ShadowedBistro
+**Description**  
+This example shows shadows for directional and spot lights in a relatively complex scene.  It may contains more meshes and more spot lights, and lesser control options than Shadow Example.  For the test for more detailed control of lights and shadows, use of Shadow Example is recommended.  
+<br/>
+It contain only a mesh, BistroExterior, a directional light with shadows, and variable count of spot lights with shadows.  
+<br/>  
+**Debug Menu**  
+You can move camera by ASDWQE key and mouse.  
+You can check the shadows with default setting, but this example has the following control options.  
+![ShadowedBistro_Menu](https://user-images.githubusercontent.com/79114701/170133965-27b69867-25ee-4c15-9018-84c9c487069c.png)  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+By pressing ASDWQE keys and mouse, you can move camera to a location where you can see shadows of directional and spot lights.  The following screenshots are of initial camera location.
+<br/>
+The default setting.
+<br/>
+![ShadowedBistro_Default](https://user-images.githubusercontent.com/79114701/170134151-5930ad7f-101d-4cdc-8037-db0bb795a5ef.png)
+<br/>
+By setting Directional Light's Intensity to 0, you can see lights and shadows of only spot lights.  
+![ShadowedBistro_spotlightshadows](https://user-images.githubusercontent.com/79114701/170134209-0f2c2f64-87a3-40ab-b913-9f61a10865b2.png)  
+By setting Spot Light's Intensity to 0, you can see lights and shadows of only directional lights.  
+![ShadowedBistro_directionallightshadows](https://user-images.githubusercontent.com/79114701/170134279-b425555e-5d53-4b35-9a44-20a13ae71125.png)  
+<br/>
+By removing check of Spot Light's "Enable Shadow", you can see spot light without shadows.  (We do not have the corresponding checkbox for directional lights.)  
+![ShadowedBistro_wo_spotlightshadows](https://user-images.githubusercontent.com/79114701/170134340-25a3a59d-b4b5-4deb-ba44-6d260f7c53c5.png)  
+<br/>
+By changing Spot Light's Number, you can increase/decrease the number of spot lights.  (The maximum number depend on the device.  If the device does not have sufficient memory, it may crash. The screenshot below is of number 50.)  
+![ShadowedBistro_50spotlights](https://user-images.githubusercontent.com/79114701/170134409-7df70307-1a25-4a75-a79a-59490305cf85.png)  
+<br/>
+**Platform Support**  
+It was checked with DX12 and Vulkan on Windows OS PC.  
+It was not checked the other platform yet like macOS, iOS, or Android.  
+<br/>
 
-# SkinnedMesh
 
 # SSAO
+**Description**  
+The SSAO (Screen Space Ambient Occlusion) sample loads Bistro and outputs the computed SSAO values to the screen:  
+<img width="887" alt="SSAO Pic 01" src="https://user-images.githubusercontent.com/79114701/170134762-2782d75f-7735-46ba-af1c-247293a6bb82.png">  
+<br/>
+**Debug Menu**  
+The SSAO sample lists the following options in it's ImGui menu:  
+<br/>
+* SSAO Strength: The strength of the SSAO effect - the higher this value the darker the SSAO will appear  
+* Enable Blur: Whether a blur is applied to the computed SSAO buffer. Enabling with result in a smoother looking SSAO image  
+* Blur Strength: How strong of a blur to apply to the SSAO. Weaker values will result in a sharper albeit more noisy image.  
+* Blur Sharpness: The SSAO blur tries to respect geometric edges to avoid smearing the SSAO across edges or objects. Increasing this value will result in a sharper looking blur, whereas decreasing it will result in a softer looking SSAO blur.  
+* Blur Edge Threshold: An edge threshold can be specified for the blur to ignore depth changes of a certain value. This has the most effect at small values.  
+* Enable Downsample: Whether to downsample the depth buffer and perform SSAO and blur on the downsampled result before upsampling. This is an optimization that results in less detailed SSAO.  
+<br/>
+**Test Cases**  
+The sample should load the Bistro level and display SSAO similar to the image above. Each of the above listed parameters when modified should have the described effect.  
+<br/>
+Automation: There is no automated screenshot for SSAO yet but one will be added in the near future.  
+<br/>
+
+
 
 # SSR
+**Description**  
+The SSR example demonstrates Screenspace Reflections.  It consists of a simple scene with three models and a ground plane, with the ability to adjust the material on the ground plane.  
+<br/>
+![SSR Sample](https://user-images.githubusercontent.com/79114701/170135176-0e80cb38-3750-470e-ac43-ebb3b1c919a1.png)  
+<br/>
+The debug panel provides the following options:  
+![SSR Sample Sidebar](https://user-images.githubusercontent.com/79114701/170135283-72f71c5d-3653-405c-9608-5a70784c7f39.png)  
+<br/>
+* Enable SSR.  Enables or Disables the rendering of screenspace reflections in the scene.  
+* Ground Plane Material.  Selects the type of material used on the ground plane.  Each option provides a material with a different roughness value.  
+<br/>
 
 # Tonemapping
+**Description**  
+This sample helps visualize how our ACES tone mapping will affect various colors and levels of brightness.  The test pattern texture contains a wide range of colors which can be interpreted as sRGB, linear sRGB, ACEScg, or ACES2065. These colors are then put through our tone mapping pipeline and displayed on the screen.  
+<br/>
+**Test Pattern**  
 
-# Transparency
+# Transparency  
+This sample helps visualize how our ACES tone mapping will affect various colors and levels of brightness.  The test pattern texture contains a wide range of colors which can be interpreted as sRGB, linear sRGB, ACEScg, or ACES2065. These colors are then put through our tone mapping pipeline and displayed on the screen.  
+<br/>
+**Test Pattern**
+The test pattern is a 32 bit per channel texture allowing the full range of floating point values to be represented. The top section contains Ev100 values, and the bottom contains linear values. Each of those sections is split into 7 rows for various colors.  
+<br/>
+_**Top Row - EV100**_  
+![image2021-2-25_12-55-50](https://user-images.githubusercontent.com/79114701/170146645-db5ee4a2-d3cd-42de-8f3f-806ad7c01e70.png)  
+<br/>
+The top row contains values related to EV100 stops, where EV of 0 represents medium gray, or 0.18 raw. The numbers at the top are the EV100 values, while the numbers on the bottom are the raw brightness values encoded in the texture.  
+<br/>
+_**Bottom Row - Linear**_  
+![image2021-2-25_13-0-55](https://user-images.githubusercontent.com/79114701/170146727-36a2b5b8-79a2-4edd-a0f8-47c3fa512a9f.png)  
+<br/>
+**Input Color Space**  
+The test pattern texture can be interpreted as being in several different color spaces. That color space is then converted to our working space (ACEScg) before going through the rest of the tonemapping pipeline.  
+<br/>
+sRGB color spaces - https://en.wikipedia.org/wiki/SRGB  
+<br/>
+* sRGB - This is a perceptual space that many people are used to working with roughly corresponding to a gamma of 2.2. 1.0 represents white, and 0.5 represents medium gray.  
+* Linear sRGB - Uses the same color primaries as sRGB, but without the gamma curve.  
+<br/>
+ACES color spaces - https://en.wikipedia.org/wiki/Academy_Color_Encoding_System  
+<br/>
+* ACEScg - This is our working space, so no actual color transformation takes place in this mode - the color values from the texture are interpreted as-is. ACEScg is the recommended working space for use with rendering.  
+* ACES2065 - This is the "standard" ACES color space using the AP0 primaries and recommended for long term storage of image data.
+<br/>  
 
