@@ -279,8 +279,8 @@ Note that there may be some squarish flickering if a huge number (~250) of light
 <br/>
 **Debug Menu**  
 By default there is a large menu bar on the right hand side showing the following:  
-* Performance metrics
-* Light spawn controls
+* Performance metrics  
+* Light spawn controls  
 * Heatmap activation controls  
 <br/>
 **Test Cases (with expected results and screenshots)**  
@@ -481,11 +481,6 @@ The debug panel provides the following options:
 This sample helps visualize how our ACES tone mapping will affect various colors and levels of brightness.  The test pattern texture contains a wide range of colors which can be interpreted as sRGB, linear sRGB, ACEScg, or ACES2065. These colors are then put through our tone mapping pipeline and displayed on the screen.  
 <br/>
 **Test Pattern**  
-
-# Transparency  
-This sample helps visualize how our ACES tone mapping will affect various colors and levels of brightness.  The test pattern texture contains a wide range of colors which can be interpreted as sRGB, linear sRGB, ACEScg, or ACES2065. These colors are then put through our tone mapping pipeline and displayed on the screen.  
-<br/>
-**Test Pattern**
 The test pattern is a 32 bit per channel texture allowing the full range of floating point values to be represented. The top section contains Ev100 values, and the bottom contains linear values. Each of those sections is split into 7 rows for various colors.  
 <br/>
 _**Top Row - EV100**_  
@@ -510,3 +505,4 @@ ACES color spaces - https://en.wikipedia.org/wiki/Academy_Color_Encoding_System
 * ACES2065 - This is the "standard" ACES color space using the AP0 primaries and recommended for long term storage of image data.
 <br/>  
 
+# Transparency  
