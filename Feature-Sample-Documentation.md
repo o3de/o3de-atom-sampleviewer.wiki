@@ -228,10 +228,51 @@ The sample has a number of controls for adjusting the diffuse probes and lights 
 <br/>
 
 
+# Exposure  
+**Description**  
+This example demonstrates the Exposure feature. The sample scene contains a single point light to produce an environment with varying levels of brightness.  
+<br/>
+**Debug Menu**  
+![Debug_Menu 01](https://user-images.githubusercontent.com/79114701/170114001-d42dd2bb-d62b-44de-b5ce-81d34ccbeecd.png)  
+<br/>  
+The camera can be moved using WASDQE keys and the mouse.  
+<br/>
+The two main modes of operation are: using only manual exposure control, and using auto-exposure (while manual control can still be used for manual compensation).  
+<br/>
+**Test Cases**  
+Manual control only. The exposure should not change due to changes in the scene being captured by the camera. For example, as the camera is moved from looking at a bright spot of the scene, to a dark, and vice versa, the exposure should remain consistent.  
+![Main](https://user-images.githubusercontent.com/79114701/170114334-d2c51665-2480-4308-a469-98a2ebcd5e30.png)  
+<br/>
+When Manual Compensation is adjusted lower, the exposure of the scene should decrease and hence the rendered scene should appear darker.  
+![EyeAdaptation_Off 02](https://user-images.githubusercontent.com/79114701/170114428-165ffee0-f8f7-4c03-a722-5f00f3282625.png)  
+<br/>
+When Manual Compensation is adjusted higher, the rendered scene should appear brighter.  
+![EyeAdaptation_Off 01](https://user-images.githubusercontent.com/79114701/170114558-4eac6163-f8be-4e3a-b0b0-bb917a24af91.png)  
+<br/>
+It should also be possible to change the limits of the exposure by modifying the Minimum Exposure and Maximum Exposure sliders.  
+<br/>
+When Minimum Exposure is increased, the scene should get brighter.  
+![Range Min 01](https://user-images.githubusercontent.com/79114701/170114641-e435bb78-3619-4b5a-88ce-53c5a3d8d7c9.png)  
+<br/>
+Likewise when Maximum Exposure is decreased, the scene should get darker.  
+![Range Max 01](https://user-images.githubusercontent.com/79114701/170114712-faf0d094-f86b-42d4-b04f-cc9c7d8a22aa.png)  
+<br/>
+When Eye Adaptation is enabled, the exposure of the scene is adjusted based on the brightness of the scene captured by the camera.  
+<br/>
+When looking at a relatively unlit portion of the scene with Eye Adaption turned off, it should appear fairly dim.  
+![EyeAdaptation_On 01](https://user-images.githubusercontent.com/79114701/170114818-97c9c36a-59b2-4689-b970-7151e100cabd.png)  
+<br/>
+When Eye Adaptation is enabled, the exposure value should gradually increase.  
+![EyeAdaptation_On 02](https://user-images.githubusercontent.com/79114701/170114893-a070fc78-88e0-4f12-a1fa-ab7d04a03f55.png)  
+Note than changes to Manual Compensation and Minimum and Maximum Exposure also affect the exposure value when Eye Adaptation is enabled.
 
 
 
-# Exposure
+
+
+
+
+
 
 # LightCulling
 
