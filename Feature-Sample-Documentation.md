@@ -11,7 +11,7 @@ Atom has several different area light types available. Area lights provide a mor
 The area light sample allows you to setup a light and test it against any model and material. Multiple instances can quickly be created to test against a variety of metalness and roughness values since these impact the lighting result the most.
 ![image2020-12-9_14-42-10](https://user-images.githubusercontent.com/79114701/168164054-0e24a05d-8730-4ff7-a3a2-5ce7b3128fca.png)
 
-Sample Menu:  
+**Sample Menu:**  
 <br/>
 **Mesh Settings**  
 ![image2020-12-9_14-43-27](https://user-images.githubusercontent.com/79114701/168164154-585cccbc-6e5a-4fd1-87ad-3b41d458200b.png)  
@@ -129,7 +129,7 @@ This figure should be displayed.
 If the debug color does not change, Depth of Field is not running.  
 If the debug color changes but there is no blur, The processing might have a issue. To confirm, check if there are any changes by modifying Aperture F or other parameters.  
 <br/>
-_**Check Depth of Field enable/disable switching  **_
+_**Check Depth of Field enable/disable switching**_
 This figure should be displayed when 'Enabled Depth of Field' is unchecked.  
 ![DOF_BaseViewer_2](https://user-images.githubusercontent.com/79114701/170110953-dce708b9-29f7-4192-8d16-fad8d3bd0037.jpg)  
 <br/>  
@@ -264,21 +264,146 @@ When looking at a relatively unlit portion of the scene with Eye Adaption turned
 <br/>
 When Eye Adaptation is enabled, the exposure value should gradually increase.  
 ![EyeAdaptation_On 02](https://user-images.githubusercontent.com/79114701/170114893-a070fc78-88e0-4f12-a1fa-ab7d04a03f55.png)  
+<br/>
 Note than changes to Manual Compensation and Minimum and Maximum Exposure also affect the exposure value when Eye Adaptation is enabled.
 
 
 
+# LightCulling  
+**Description**  
+Atom implements a high-performance light culling system that divides the screen into small pixel tiles and then culls lights and decals against those tiles.  
+<br/>
+The Baseviewer LightCulling example is a place to spawn hundreds of lights and decals of different types in order to test correctness and measure performance improvements.  
+<br/>
+Note that there may be some squarish flickering if a huge number (~250) of lights overlap a single tile. This is to be expected.  
+<br/>
+**Debug Menu**  
+By default there is a large menu bar on the right hand side showing the following:  
+* Performance metrics
+* Light spawn controls
+* Heatmap activation controls  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+![baseview](https://user-images.githubusercontent.com/79114701/170115905-300a2828-9209-49d2-83b7-5cdd8b7a1047.png)  
+<br/>
+![baseview HM active](https://user-images.githubusercontent.com/79114701/170115947-a65941fd-b67b-4ff3-839d-5aa63a9763a0.png)  
+<br/>
+**Automation**  
+The lights are always spawned in the same location, which should aid testing. However the framerate counter on the right hand side may complicate matters if the UI layer is taken for comparison.  
+<br/>
+**Platform Support**  
+This sample has been tested on D3D12 and Vulkan, on AMD and Nvidia hardware.  
+<br/>
 
 
 
 
-
-
-# LightCulling
 
 # Parallax
+**Description**  
+The sample demonstrates the effect of parallax mapping and pixel depth offset. By default you will see a cube embedded in rocky terrain with a directional light orbiting around it and casting a shadow.  
+<br/>
+**Debug Menu**  
+![image2020-10-8_18-35-47](https://user-images.githubusercontent.com/79114701/170116339-28c49983-6390-428a-a621-a23c60259039.png)  
+<br/>
+In Lighting menu, you can select different light type to see the effect. (Only 2 light types support shadows now, we can add other light types in the future)  
+<br/>
+In the Parallax Setting menu, you can enable/disable parallax to see the effect, all the menu below will be hidden if parallax is disabled.  
+<br/>
+When PDO is enabled, the parallax shifting is also applied to the depth and shadow shaders, giving a better visual appearance with higher cost.  
+<br/>
+Factor can be used to adjust the level of the parallax illusion, making the terrain appear deeper or more shallow.  
+<br/>
+You can chose between different algorithms, the lower ones are the more time consuming algorithms, which will produce better result.  
+<br/>
+The different Quality levels control the number of iterations used to evaluate the surface; the more steps you have, more accurate the result and the more costly the calculation.  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+<br/>
+**Automated**  
+Run the script  parallaxtest.bv.luac  
+<br/>
+**Manual**  
+As shown in the video below...  
+<br/>
+1. First increase the Factor value so you can see the depth effect really well.  
+2. Observe the orbiting light. 
+3. Rotate the camera and observe the terrain looks good, the cube is intersecting the terrain, deeper parts of the terrain disappear as they are occluded by closer higher parts of the terrain.  
+
+https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4  
+<br/>
+4. Change to Spot Light. The results should be similar to the Directional Light but looks like a spot light of course.  
+5. Turn off auto-rotation. The light should stop in a fixed position.  
+6. Drag the Direction slider. The light short rotate according to your input.  
+7. Toggle Enable Parallax. You should see the effect turn off and on.  
+
+https://user-images.githubusercontent.com/79114701/170117479-99f08485-4c32-4377-ab8d-7eedd2bbc635.mp4  
+<br/>
+8. Toggle Enable PDO. The terrain itself should still appear to have depth, but there won't be any shadows cast inside the terrain, and the cube and its shadow will look like they are floating above the terrain.  
+
+https://user-images.githubusercontent.com/79114701/170117506-23d800de-1850-4e72-9d6d-745e82c797b1.mp4  
+<br/>
+9. (For the next couple steps, put the camera at a low angle; this will show the quality differences more clearly).  
+* Cycle through each of the Algorithm options and notice the quality increase as you go down the list (the bottom 2-3 algorithms may show only a subtle difference between them).  
+* Cycle through each of the Quality levels and notice the quality increase as you go down the list.  
+10. Try dragging each of the Plane Setting sliders to some non-default position and observe changes in the shape, size, and orientation of the terrain. The important thing to look for here is unnatural distortions (if it doesn't look wildly broken, it's probably working right).  
+
+https://user-images.githubusercontent.com/79114701/170117590-dcdeb558-c0e9-47c6-abe2-ed3446fa4924.mp4  
+<br/>
+**Platform Support**  
+Should be able to run on all platform.  
+<br/>  
+
+
+
+
 
 # Shadow
+**Description**  
+This example shows shadows for directional and spot lights in a simple scene.  It has more control options than the ShadowedBistro Example.  
+<br/>
+It contain two meshes (floor and bunny), a directional light with shadows, and three spot lights with shadows.  
+<br/>
+**Debug Menu**  
+You can move camera by mouse.  
+<br/>
+You can check the shadows with default setting, but this example has the following control options.  
+![Shadow_Menu](https://user-images.githubusercontent.com/79114701/170118518-797806e3-7300-471c-8ab4-0fad73902ac1.png)  
+**Test Cases (with expected results and screenshots)**  
+By mouse dragging with pressing middle or right button, or scrolling mouse wheel, you can move camera.  The following screenshots are of the initial camera position.  You can also stop the move of light by removing checks in "Auto Rotation" checkboxes in Directional Light and Spot Lights section.  
+<br/>
+The default setting with Directional Light → Direction is 0 deg and Spot Lights → Base Direction is 0 deg.  We refer this setting by (0).  
+<br/>
+![Shadow_dir0_spot0](https://user-images.githubusercontent.com/79114701/170118964-22cb5665-6341-4c4a-aecd-d01e1b62445b.png)  
+From (0), setting Intensity to 0 of each Red/Green/Blue in Spot Lights section, you can see shadows of only directional light.  We refer this setting by (0-D).  
+<br/>
+![Shadow_only_directional](https://user-images.githubusercontent.com/79114701/170119062-e7112a9d-119d-47cb-88d5-4b88eec9c35e.png)  
+<br/>
+From (0), setting Intensity to 0 of Directional Light, you can see shadows of only spot lights. We refer this setting by (0-S).
+![Shadow_only_spot](https://user-images.githubusercontent.com/79114701/170119178-1a0e9bd3-ef34-44f1-a3b0-ae62874ceb16.png)  
+<br/>
+From (0-D), setting enabling "Debug Coloring" in Directional Light section, you can see how cascade is split.  
+![Shadow_debug_color](https://user-images.githubusercontent.com/79114701/170119232-10735ccb-7883-4320-b8d6-5d346009babe.png)  
+<br/>
+From (0-D), setting FoVY to 20 deg in Camera section, you can see the shadows in a zoomed-in view.  We refer this setting by (0-D-Z)  
+![Shadow_zoomed](https://user-images.githubusercontent.com/79114701/170119522-4d317e69-e1e8-4dd2-9e66-3128637a0780.png)  
+<br/>
+From (0-D-Z), setting Filtering to "ESM+PCF" and "Boundary Width in meter" to 0.1 in Directional Light section, you can see shadow boundary is soften. (This feature is disabled in MVP 0.5.)  
+![Shadow_ESMPCF](https://user-images.githubusercontent.com/79114701/170119592-bd117867-bef9-4820-8924-04f984e58f7f.png)  
+<br/>
+From (0-S), disabling "Enable Shadow" checkboxes for Green and Blue in Spot Lights section, you can see only Red light has shadows.  
+![Shadow_only_red_has_shadow](https://user-images.githubusercontent.com/79114701/170119683-e3812576-2218-4454-95a5-c6eb0479878d.png)  
+<br/>
+From (0-S), setting "Intensity" to 0 for Green and Blue in Spot Lights section, you can see only Red light appears with shadows.  
+![Shadow_red_only](https://user-images.githubusercontent.com/79114701/170119794-2e2fa247-a8db-47ad-b60f-4314aab9b6c0.png)  
+<br/>
+**Platform Support**  
+It was checked with DX12 and Vulkan on Windows OS PC.  
+<br/>
+It was not checked the other platform yet like macOS, iOS, or Android.  
+<br/>
+
+
 
 # ShadowedBistro
 
