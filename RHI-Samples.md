@@ -42,11 +42,38 @@ b. Camera movement with the mouse.
 **Platform Support:**  
 DX12, Vulkan and Metal
 <br/>
-
+<br/>
 
 # BindlessPrototype
+**Description**  
+Graphics APIs have limited support for Bindless resources by using extensions, however, very few hardware supports these extensions dedicated to Bindless resources. This sample explores a way to achieve bindless resources that is available for "most" hardware by allocating a StorageBuffer with a sizeable amount of Floats. This FloatBuffer (Float StorageBuffer) is attached to all drawcalls within the sample. Each allocated resource is allocated from the FloatBuffer, and returns a Handle, which acts as an offset within the Float StorageBuffer. This handle can be send to the shader via either a UniformBuffer or PushConstant.  
+<br/>
+All textures used in this sample are allocated in a TextureDescriptor array, and will be bound to all shaders used in this sample, similar to the FloatBuffer. This means that all textures are available for each drawcall.  
+<br/>
+**Screenshots**  
+![BindlesPrototype](https://user-images.githubusercontent.com/79114701/170347082-f976dd8a-0e73-4323-9f3a-c643de71cd63.jpg)  
+<br/>
+With this approach, it's possible to create drawcalls with less binding, and makes it possible to generate drawcalls on the device, instead of the hosts.  
+<br/>
+There are some caveats with this approach:  
+* Less efficient memory type: It relies on a StorageBuffer, rather then an UniformBuffer for its uniform data  
+* Requires more use of registers due to more descriptors being bound  
+* Still requires extensions (sampling from a DescriptorArray), but is supported by more hardware than the bindless extension  
+* The index used to sample from a DescriptorArray needs to be uniform across all shader invocations. Varying indices is possible, but only with an additional extension.  
+
+
 
 # Compute
+**Description**
+This sample test the functionality of dispatch pipeline.  
+<br/>
+It create a 2D Julia Fractal based on cosine and sine function of time.  
+<br/>
+The fractal is calculated in a graphics scope that runs a compute shader and feed the result to raster scope. Both scopes run on the graphics queue.  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+![computesmall](https://user-images.githubusercontent.com/79114701/170354638-14b20895-6b1c-4054-8dea-ca2cb0cc8974.gif)
+<br/>
 
 # CopyQueue
 
