@@ -172,7 +172,7 @@ Test Cases (with expected results and screenshots)
 ![NoMSAA](https://user-images.githubusercontent.com/79114701/170358838-5d7feac4-6c01-4767-aafc-3435e38d7275.jpg)
 ![4xMSAACustomResolve](https://user-images.githubusercontent.com/79114701/170358784-8f6b9449-1c53-4353-a53b-94e36edbecac.jpg)  
 <br/>
-Platform Support:  
+_**Platform Support:**_  
 DX12, Vulkan and Metal  
 <br/>
 Available options depend on the device capabilities:  
@@ -190,13 +190,13 @@ There are no controls or menu.
 ![MultipleViews](https://user-images.githubusercontent.com/79114701/170359129-af97065d-d941-4c3b-860f-d75f9c1df49d.gif)  
 The scene is a red plane with a blue cube sitting on it. There are 2 views of the scene: the main (aka camera) view and the light view. The light view casts a shadow of the blue cube onto the red plane, the shadow is then visible in the main view.  
 <br/>
-Metrics  
+_**Metrics**_  
 No specific metrics.  
 <br/>
-Automation  
+_**Automation**_  
 No automation.  
 <br/>
-Platform Support  
+_**Platform Support**_  
 Should be supported on all platforms.  
 <br/>  
 
