@@ -111,17 +111,17 @@ The commands are generated at initialization by the CPU. Each frame a compute sh
 <br/>
 
 Depending on the capabilities of the platform the sample can run the following indirect commands:   
-a)Inline Constants Command + Set Vertex View Command + Set Index View Command + Draw Indexed Command  
-b)Draw Indexed command  
+a) Inline Constants Command + Set Vertex View Command + Set Index View Command + Draw Indexed Command  
+b) Draw Indexed command  
 <br/>
-Depending on capabilities, the samples may use a count buffer. The number of indirect draw calls is also determinate by device capabilities.    
+Depending on capabilities, the samples may use a count buffer. The number of indirect draw calls is also determinate by device capabilities.  
 <br/>
 **Debug Menu**  
 ![IndirectRenderingSettings](https://user-images.githubusercontent.com/79114701/170358042-48f438da-1908-4d19-be71-8fa8c53f9154.jpg)  
 <br/>
 The sample has two user control variables:  
-a)The cull offset. This increase or decrease the width of the culling area.  
-b)The number of primitives to render to render.  
+a) The cull offset. This increase or decrease the width of the culling area.  
+b) The number of primitives to render to render.  
 <br/>
 **Test Cases (with expected results and screenshots)**  
 ![IndirectRendering](https://user-images.githubusercontent.com/79114701/170358205-a8beec00-d562-4910-9275-abbc0797bc6c.jpg)  
