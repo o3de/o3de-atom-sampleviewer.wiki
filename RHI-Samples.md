@@ -111,12 +111,11 @@ The commands are generated at initialization by the CPU. Each frame a compute sh
 <br/>
 
 Depending on the capabilities of the platform the sample can run the following indirect commands:
-1)  Inline Constants Command + Set Vertex View Command + Set Index View Command + Draw Indexed Command
-2)  Draw Indexed command
+1.)  Inline Constants Command + Set Vertex View Command + Set Index View Command + Draw Indexed Command
+2.)  Draw Indexed command
 
 <br/>
-Depending on capabilities, the samples may use a count buffer.  
-The number of indirect draw calls is also determinate by device capabilities.  
+Depending on capabilities, the samples may use a count buffer. The number of indirect draw calls is also determinate by device capabilities.  
 <br/>
 **Debug Menu**  
 ![IndirectRenderingSettings](https://user-images.githubusercontent.com/79114701/170358042-48f438da-1908-4d19-be71-8fa8c53f9154.jpg)  
