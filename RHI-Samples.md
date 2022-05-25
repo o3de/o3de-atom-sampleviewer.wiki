@@ -270,8 +270,8 @@ The red back quad should not be render when the front white semi transparent qua
 The following options are available:  
 <br/>
 _**Type:**_ the mode to use (both modes should have the same result)  
-* Occlusion: This is a query to check if the quad is being occluded  
-* Predication: This use a predication query to decides to render the quad.  
+- Occlusion: This is a query to check if the quad is being occluded  
+- Predication: This use a predication query to decides to render the quad.  
 _**Enable Precision occlusion (if supported): **_this will show how many fragments of the red quad are not being occluded. It should be 0 when the red quad is fully occluded. This option is only available when mode is occlusion.  
 <br/>
 ![queries_precision_occlusion](https://user-images.githubusercontent.com/79114701/170360799-33a530f6-149f-41a4-bc92-6f41ca8c4a43.jpg)  
@@ -342,6 +342,7 @@ _**Set exposure :**_ set exposure for the tone mapper, as the raw image is HDR
 <br/>
 _**Fake light SH set :**_ this section display the result of a special SH coefficients "fakeLight" computed at run time instead of prebaked for validation. Pressing Recompute  button will trigger a recomputation of coefficients, if the coefficients set list is set to fakeLight at the mean time the result displayed on the sphere will update progressively as well.  
 <br/>
+
 # Stencil
 
 # Subpass
