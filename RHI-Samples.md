@@ -269,9 +269,10 @@ The red back quad should not be render when the front white semi transparent qua
 <br/>
 The following options are available:  
 <br/>
-_**Type:**_ the mode to use (both modes should have the same result)  
-- Occlusion: This is a query to check if the quad is being occluded  
-- Predication: This use a predication query to decides to render the quad.  
+_**Type:**_ the mode to use (both modes should have the same result)
+- Occlusion: This is a query to check if the quad is being occluded
+- Predication: This use a predication query to decides to render the quad.
+<br/>
 _**Enable Precision occlusion (if supported): **_this will show how many fragments of the red quad are not being occluded. It should be 0 when the red quad is fully occluded. This option is only available when mode is occlusion.  
 <br/>
 ![queries_precision_occlusion](https://user-images.githubusercontent.com/79114701/170360799-33a530f6-149f-41a4-bc92-6f41ca8c4a43.jpg)  
@@ -319,15 +320,15 @@ This example demonstrates a range of functionalities provided by spherical harmo
 **Demo Mode:**  
 **_Button "Switch to Render mode" :_** By clicking this button, example will switch to render mode and debug menu will be replaced with render mode menu, please see Render Mode section for more information.  
 <br/>
-_**Band L :**_ band index of SH coefficients for demonstration, this number should be a non negative integer.  
+_**Band L :**_ Band index of SH coefficients for demonstration, this number should be a non negative integer.  
 <br/>
-_**Order M :**_ order of SH coefficients, this number should be both smaller or equal to L and greater or equal to -L, invalid number will be rejected and restored to last valid input.  
+_**Order M :**_ Order of SH coefficients, this number should be both smaller or equal to L and greater or equal to -L, invalid number will be rejected and restored to last valid input.  
 <br/>
-_**Solver :**_  change the solver used to generate SH coefficient set, each solver's name is composited by the algorithm it used + maximum band index it fully support (band index starts from 0 thus the number of supported band is band index + 1). E.g. poly3 solver use analytical polynomial solution to generate SH coefficients and is able to fully generate at most 4 band coefficients.  
+_**Solver :**_  Change the solver used to generate SH coefficient set, each solver's name is composited by the algorithm it used + maximum band index it fully support (band index starts from 0 thus the number of supported band is band index + 1). E.g. poly3 solver use analytical polynomial solution to generate SH coefficients and is able to fully generate at most 4 band coefficients.  
 <br/>
-_Note:_ naiveFull support at most L=64 full band generation and at most L=130 for band 0 generation, generally speaking the sum of L+M depends the upper limits of the solver, for naiveFull this number is 130. This limitation arise from maximum precision of 32bit float, thus noteworthy the library on cpu side (SphericalHarmonics.h) has much wider support range then it's AZSL version, due to the usage of double precision float.  
+_Note:_ NaiveFull support at most L=64 full band generation and at most L=130 for band 0 generation, generally speaking the sum of L+M depends the upper limits of the solver, for naiveFull this number is 130. This limitation arise from maximum precision of 32bit float, thus noteworthy the library on cpu side (SphericalHarmonics.h) has much wider support range then it's AZSL version, due to the usage of double precision float.  
 <br/>
-_**Distortion :**_ enables distortion for visualization, which means for each point on the sphere it's radius will be scaled by the magnitude of SH coefficient it represents. A comparison between distortion enable / disable is included in the Test Cases section  
+_**Distortion :**_ Enables distortion for visualization, which means for each point on the sphere it's radius will be scaled by the magnitude of SH coefficient it represents. A comparison between distortion enable / disable is included in the Test Cases section  
 <br/>
 ![RenderModeDebugMenu](https://user-images.githubusercontent.com/79114701/170361854-26913ee4-5808-45d6-8c49-f3ded43cf961.png)  
 <br/>  
