@@ -109,6 +109,7 @@ This samples demonstrates the use of indirect rendering by rendering a group of 
 It uses an indirect buffer that contains a list of commands to be executed by the GPU in an indirect manner.  
 The commands are generated at initialization by the CPU. Each frame a compute shader culls the commands that are outside a designated area and the remaining commands are draw using indirect calls.  
 <br/>
+
 Depending on the capabilities of the platform the sample can run the following indirect commands:
 1)  Inline Constants Command + Set Vertex View Command + Set Index View Command + Draw Indexed Command
 2)  Draw Indexed command
