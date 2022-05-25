@@ -255,9 +255,10 @@ RHI/MultiViewportSwapchainComponent
 # Queries
 **Description**  
 This sample tests the use of QueryPools for occlusion queries, predication, timestamp information and pipeline statistics. Three quads are rendered in the following order:  
-A. A red quad in the back that may be occluded.  
-B. A white semi transparent quad in the front that may occlude the one in the back and it moves side to side (it's transparent to be able to see if the red quad is being render).  
-C. A bounding box quad that represent the first quad. This quad doesn't write to the rendertargets and is used to write to the current occlusion query.  
+<br/>
+**A.** A red quad in the back that may be occluded.  
+**B.** A white semi transparent quad in the front that may occlude the one in the back and it moves side to side (it's transparent to be able to see if the red quad is being render).  
+**C.** A bounding box quad that represent the first quad. This quad doesn't write to the rendertargets and is used to write to the current occlusion query.  
 <br/>
 A bounding box quad that represent the first quad. This quad doesn't write to the rendertargets and is used to write to the current occlusion query.  
 Predication is available for platforms that support it. A separate scope is in charge of copying the data from the QueryPool to a buffer that is used later for predication.  
@@ -268,10 +269,10 @@ The red back quad should not be render when the front white semi transparent qua
 <br/>
 The following options are available:  
 <br/>
-Type: the mode to use (both modes should have the same result)  
-     Occlusion: This is a query to check if the quad is being occluded  
-     Predication: This use a predication query to decides to render the quad.  
-Enable Precision occlusion (if supported): this will show how many fragments of the red quad are not being occluded. It should be 0 when the red quad is fully occluded. This option is only available when mode is occlusion.  
+_**Type:**_ the mode to use (both modes should have the same result)  
+* Occlusion: This is a query to check if the quad is being occluded  
+* Predication: This use a predication query to decides to render the quad.  
+_**Enable Precision occlusion (if supported): **_this will show how many fragments of the red quad are not being occluded. It should be 0 when the red quad is fully occluded. This option is only available when mode is occlusion.  
 <br/>
 ![queries_precision_occlusion](https://user-images.githubusercontent.com/79114701/170360799-33a530f6-149f-41a4-bc92-6f41ca8c4a43.jpg)  
 <br/>
