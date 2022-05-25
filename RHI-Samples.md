@@ -119,7 +119,6 @@ Depending on capabilities, the samples may use a count buffer. The number of ind
 **Debug Menu**  
 ![IndirectRenderingSettings](https://user-images.githubusercontent.com/79114701/170358042-48f438da-1908-4d19-be71-8fa8c53f9154.jpg)  
 The sample has two user control variables:  
-<br/>
 a) The cull offset. This increase or decrease the width of the culling area.  
 b) The number of primitives to render to render.  
 <br/>
