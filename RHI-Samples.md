@@ -9,7 +9,8 @@ It has no control or menu.
 ![A2C_20200611](https://user-images.githubusercontent.com/79114701/170155658-815a6a57-86b0-4cba-b7dd-cf74e12c3f07.png)  
 <br/>
 It displays rotating three tiny foliage consists of two textured plates. The three differ with masking method.  The characteristics are from left to right:  
-a. "Source Over"  
+<br/>
+1. "Source Over"  
 Antialiased. It seems to be nice at a glance, but near-far relationship between two textures is sometimes flipped.  
 2. "Alpha Testing"  
 Non-antialiased, and near-far relationship is correct.  
@@ -55,11 +56,11 @@ All textures used in this sample are allocated in a TextureDescriptor array, and
 <br/>
 With this approach, it's possible to create drawcalls with less binding, and makes it possible to generate drawcalls on the device, instead of the hosts.  
 <br/>
-There are some caveats with this approach:  
-* Less efficient memory type: It relies on a StorageBuffer, rather then an UniformBuffer for its uniform data  
-* Requires more use of registers due to more descriptors being bound  
-* Still requires extensions (sampling from a DescriptorArray), but is supported by more hardware than the bindless extension  
-* The index used to sample from a DescriptorArray needs to be uniform across all shader invocations. Varying indices is possible, but only with an additional extension.  
+There are some caveats with this approach:
+* Less efficient memory type: It relies on a StorageBuffer, rather then an UniformBuffer for its uniform data
+* Requires more use of registers due to more descriptors being bound
+* Still requires extensions (sampling from a DescriptorArray), but is supported by more hardware than the bindless extension
+* The index used to sample from a DescriptorArray needs to be uniform across all shader invocations. Varying indices is possible, but only with an additional extension.
 
 
 
