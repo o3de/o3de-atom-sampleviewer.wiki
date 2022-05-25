@@ -506,3 +506,15 @@ ACES color spaces - https://en.wikipedia.org/wiki/Academy_Color_Encoding_System
 <br/>  
 
 # Transparency  
+**Description**  
+The sample test for transparency material.  
+10 double sided quads are put in the scene, apply default transparency material with different color.  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+A lua script is written to test the sample, take 2 screenshots from front and back of the quads queue.  
+![image2020-10-8_13-54-46](https://user-images.githubusercontent.com/79114701/170155353-9636c224-3ecb-4327-b476-630e329b49a6.png)  
+<br/>
+**Platform Support**  
+Should be able to run on all platform.  
+<br/>
+
