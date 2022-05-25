@@ -228,7 +228,7 @@ There are no controls or menu.
 <br/>
 There is one red cube rendered multiple times over multiple command lists with thousands of draw calls with a total of a million plus polygons. Each cube is rotating in place.  
 <br/>
-**Metrics ** 
+**Metrics**  
 No specific metrics.  
 <br/>
 **Automation**  
@@ -256,9 +256,9 @@ RHI/MultiViewportSwapchainComponent
 **Description**  
 This sample tests the use of QueryPools for occlusion queries, predication, timestamp information and pipeline statistics. Three quads are rendered in the following order:  
 <br/>
-**A.** A red quad in the back that may be occluded.  
-**B.** A white semi transparent quad in the front that may occlude the one in the back and it moves side to side (it's transparent to be able to see if the red quad is being render).  
-**C.** A bounding box quad that represent the first quad. This quad doesn't write to the rendertargets and is used to write to the current occlusion query.  
+**A.** Red quad in the back that may be occluded.  
+**B.** White semi transparent quad in the front that may occlude the one in the back and it moves side to side (it's transparent to be able to see if the red quad is being render).  
+**C.** Bounding box quad that represent the first quad. This quad doesn't write to the rendertargets and is used to write to the current occlusion query.  
 <br/>
 A bounding box quad that represent the first quad. This quad doesn't write to the rendertargets and is used to write to the current occlusion query.  
 Predication is available for platforms that support it. A separate scope is in charge of copying the data from the QueryPool to a buffer that is used later for predication.  
@@ -266,7 +266,6 @@ Predication is available for platforms that support it. A separate scope is in c
 The red back quad should not be render when the front white semi transparent quad is occluding it.  
 <br/>
 **Debug Menu**  
-<br/>
 The following options are available:  
 <br/>
 
