@@ -279,9 +279,9 @@ Note that there may be some squarish flickering if a huge number (~250) of light
 <br/>
 **Debug Menu**  
 By default there is a large menu bar on the right hand side showing the following:  
-* Performance metrics  
-* Light spawn controls  
-* Heatmap activation controls  
+ a. Performance metrics  
+ b. Light spawn controls  
+ c. Heatmap activation controls  
 <br/>
 **Test Cases (with expected results and screenshots)**  
 ![baseview](https://user-images.githubusercontent.com/79114701/170115905-300a2828-9209-49d2-83b7-5cdd8b7a1047.png)  
@@ -325,9 +325,9 @@ Run the script  parallaxtest.bv.luac
 <br/>
 **Manual**  
 As shown in the video below...  
-<br/>
+<br/>  
 1. First increase the Factor value so you can see the depth effect really well.  
-2. Observe the orbiting light. 
+2. Observe the orbiting light.  
 3. Rotate the camera and observe the terrain looks good, the cube is intersecting the terrain, deeper parts of the terrain disappear as they are occluded by closer higher parts of the terrain.  
 
 https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4  
