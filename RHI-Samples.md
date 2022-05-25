@@ -273,8 +273,9 @@ The following options are available:
 _**Type:**_ the mode to use (both modes should have the same result)
 - Occlusion: This is a query to check if the quad is being occluded
 - Predication: This use a predication query to decides to render the quad.
+
 <br/>
-_**Enable Precision occlusion (if supported): **_this will show how many fragments of the red quad are not being occluded. It should be 0 when the red quad is fully occluded. This option is only available when mode is occlusion.  
+_**Enable Precision occlusion (if supported):**_this will show how many fragments of the red quad are not being occluded. It should be 0 when the red quad is fully occluded. This option is only available when mode is occlusion.  
 <br/>
 ![queries_precision_occlusion](https://user-images.githubusercontent.com/79114701/170360799-33a530f6-149f-41a4-bc92-6f41ca8c4a43.jpg)  
 <br/>
