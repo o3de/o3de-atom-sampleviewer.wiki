@@ -247,6 +247,7 @@ RHI/MultiViewportSwapchainComponent
 <br/>
 **Test Cases (with expected results and screenshots)**  
 ![MultiViewRHISample](https://user-images.githubusercontent.com/79114701/170360385-6c7e7dcc-1c26-49a5-b3b2-c03a95740497.jpg)  
+<br/>
 ![MultiViewRHISample2](https://user-images.githubusercontent.com/79114701/170360395-a34d51c2-a721-4628-8eea-321b7c8aef7f.jpg)  
 <br/>  
 
@@ -254,8 +255,9 @@ RHI/MultiViewportSwapchainComponent
 # Queries
 **Description**  
 This sample tests the use of QueryPools for occlusion queries, predication, timestamp information and pipeline statistics. Three quads are rendered in the following order:  
-1. A red quad in the back that may be occluded.  
-2. A white semi transparent quad in the front that may occlude the one in the back and it moves side to side (it's transparent to be able to see if the 3. red quad is being render).  
+A. A red quad in the back that may be occluded.  
+B. A white semi transparent quad in the front that may occlude the one in the back and it moves side to side (it's transparent to be able to see if the red quad is being render).  
+C. A bounding box quad that represent the first quad. This quad doesn't write to the rendertargets and is used to write to the current occlusion query.  
 <br/>
 A bounding box quad that represent the first quad. This quad doesn't write to the rendertargets and is used to write to the current occlusion query.  
 Predication is available for platforms that support it. A separate scope is in charge of copying the data from the QueryPool to a buffer that is used later for predication.  
@@ -300,6 +302,7 @@ Metal supports occlusion mode only. Precision, Timestamp and Statistics query su
 # Raytracing
 **Description**  
 The RHI Raytracing sample demonstrates a raytracing operation against a simple scene using the RHI ray tracing abstraction classes.  The scene consists of three triangles and one rectangle, rotating in different directions around a centerpoint.  
+<br/>  
 ![RayTracing Sample](https://user-images.githubusercontent.com/79114701/170361221-d7c2a683-10d9-4ca2-9133-75e7b2034622.png)  
 <br/>
 There are two **closesthit** shaders used in the sample.  The first is a solid color shader, which is applied to the rectangle and one of the triangles.  The second is a gradient shader, which is applied to the two remaining triangles.  The **miss** shader simply returns the gray background color.  
@@ -332,7 +335,7 @@ _**Button "Switch to Demo mode" :**_ By clicking this button, example will switc
 <br/>
 _**Coefficient set :**_ provide a number of prebaked SH coefficient sets that encode diffuse irradiance of an environment map identified by the set's name. E.g. Grace set can be used to lit the sphere with diffuse irradiance of "Grace Cathedral" map. Please refers to Test Cases section for a demonstration of different maps and their results.  
 <br/>
-_**Button "Enable Gamme Correction" :**_ enable/disable gamma correction for the rendered image, since reconstructed results from SH set are HDR value.  
+_**Button "Enable Gamma Correction" :**_ enable/disable gamma correction for the rendered image, since reconstructed results from SH set are HDR value.  
 <br/>
 _**Set exposure :**_ set exposure for the tone mapper, as the raw image is HDR  
 <br/>
