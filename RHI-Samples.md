@@ -30,23 +30,13 @@ In order to get better scheduling between graphic and compute work, the sample u
 The tonemapping scope runs on a compute shader in the compute queue. The average luminance calculation used for the tonemapping also runs in a compute shader in the compute queue.  
 There's also a shadow generation and luminance map scopes.  
 <br/>
-                                                                Next / Previous Frame
-                           +-------------------------------------<----------------------------------------+
-                            |                                                                                                                    |
-                            |          +----------------+             +-------------------+           +-------+      |        +------------------+
-Graphics Queue +----->| LuminanceMap |---+      |ShadowGeneration|------>|Forward|-->+       |CopyToSwapchain|------> Present
-                                       +----------------+     |       +-------------------+           +-------+              +-------+----------+
-                                                                        |                                                                                             ^
-                                                                        |                                                                                              |
-                                                                        |       +-------------------+            +-------------+                  |
-Compute Queue                                             +--->|LuminanceReduce|------->|Tonemapping|------------+
-                                                                                +-------------------+            +-------------+
+![Async_compute_chart](https://user-images.githubusercontent.com/79114701/170346067-5f3211ef-1398-4501-9f4b-2366fc4c80d7.png)
 <br/>
 **Debug Menu**
 a. Enable/Disable async compute: it enables or disable running on a separate compute queue. The results should be the same when is on and off.
 b. Camera movement with the mouse.
-<br/>
-Test Cases (with expected results and screenshots)  
+<br/>  
+**Test Cases (with expected results and screenshots)  **
 ![AsyncCompute](https://user-images.githubusercontent.com/79114701/170156047-5ca863b3-9af1-43c6-a230-332e81b39c91.jpg)  
 <br/>
 **Platform Support:**  
