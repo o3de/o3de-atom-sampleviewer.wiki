@@ -182,7 +182,7 @@ Available options depend on the device capabilities:
 **Description**  
 The purpose of this sample is to test multiple views by rendering a simple shadow mapped scene.  
 <br/>
-Debug Menu  
+**Debug Menu**  
 There are no controls or menu.  
 <br/>
 **Test Cases**  
@@ -343,6 +343,32 @@ _**Set exposure :**_ set exposure for the tone mapper, as the raw image is HDR
 <br/>
 _**Fake light SH set :**_ this section display the result of a special SH coefficients "fakeLight" computed at run time instead of prebaked for validation. Pressing Recompute  button will trigger a recomputation of coefficients, if the coefficients set list is set to fakeLight at the mean time the result displayed on the sphere will update progressively as well.  
 <br/>
+**Test Cases (with expected results and screenshots)**  
+By clicking right mouse button and dragging around, the camera will move orbitally around the sphere. Scroll mouse scroll wheel to move camera further / closer.  
+<br/>
+_**Enable/disable distortion in demo mode:**_  
+![DistortionOptionComparison](https://user-images.githubusercontent.com/79114701/170388375-efeef943-c9cf-4df1-872d-b4c64e2cb253.png)  
+<br/>
+_**Several examples of coefficient visualization result:**_  
+![CoefficientVisualizationSample](https://user-images.githubusercontent.com/79114701/170388447-af6eb8b1-efbb-4d81-a11b-e39cbc2f09b6.png)  
+<br/>
+_**Prebaked coefficient set in render mode:**_  
+![CoefficientSet](https://user-images.githubusercontent.com/79114701/170388471-54df0173-de96-42e4-8635-a9d9101f0352.png)  
+<br/>
+_**Fake light coefficient set in render mode:**_  
+![fakeLightExample](https://user-images.githubusercontent.com/79114701/170388519-dd01d77b-0d29-435d-934f-a28a130fe560.png)
+<br/>
+_**Fake light rotation sample:**_  
+![fakeLightRotation](https://user-images.githubusercontent.com/79114701/170388553-9ffabc55-d94d-48e6-9191-9b371531783c.gif)  
+<br/>
+<br/>
+**Platform Support**  
+Checked with DX12 on Windows PC.  
+<br/>
+
+
+
+
 
 # Stencil
 
