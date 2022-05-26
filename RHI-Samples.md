@@ -425,7 +425,7 @@ _**UV Settings**_
 **a)** UV offset - Modify the slider here to apply an offset to the texture UVs. The texture should move left/right (left slider) or up/down (right slider) depending on the slider.  
 **b)** UV scaling - Modify the slider here to apply a scale to the texture UVs.  
 <br/>
-_**Use Static Sampler **_  
+_**Use Static Sampler**_  
 If you uncheck that it will allow you to pick various sampler settings like Clamp, Wrap, Mirror, Border, MirrorOnce. These settings are self explanatory in the sense that Clamp will clamp the uvs, Wrap will wrap them, e tc. Try and pick one setting and play with the uv offset sliders to ensure they are all working.  
 <br/>
 _**Test Cases (with expected results and screenshots)**_  
@@ -455,7 +455,7 @@ The TextureArray sample will test the RHI support for image array descriptors, a
 **Test Cases**  
 ![texturearray_high](https://user-images.githubusercontent.com/79114701/170533447-7d19f06b-2451-463a-8579-a9aa7d0b7920.gif)  
 <br/>
-Platform Support  
+**Platform Support**
 Vulkan, DX12 (Need to confirm more platforms)  
 <br/>  
 
