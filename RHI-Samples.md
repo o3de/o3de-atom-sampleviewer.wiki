@@ -376,23 +376,122 @@ This sample test the functionality of stencil buffer. First it render all color 
 <br/>
 The operation is:
 <br/>
-(stencil reference) <stencil function> (stencil value in the buffer)
+![Stencil_chart](https://user-images.githubusercontent.com/79114701/170531346-bdc9c584-988b-40d2-aa55-e23e926e3243.png)  
 <br/>
-       always 1                                                    0 or 1
+_**Test Cases (with expected results and screenshots)**_  
+From top left to bottom right: Never, Less, Equal, LessEqual, Greater, NotEqual, GreaterEqual, Always  
+![image2020-6-2_20-58-26](https://user-images.githubusercontent.com/79114701/170531485-967b0fe4-18aa-4f1d-8a95-ffd46105ec5f.png)  
+<br/>  
 <br/>
+
+
+
 
 # Subpass
+**Description**  
+Example that showcases the use of multiple Subpasses. This sample implements a simple deferred renderer with two subpasses.  
+The first one is a Gbuffer pass that writes to 3 render targets: position, normal and albedo.  
+The second pass is the composition one that reads from the 3 previous render targets (as subpassInputs) and then outputs the correct lighting of the scene to the swapchain.  
+<br/>
+**Debug Menu**
+Debug camera control with mouse.
+<br/>
+**Test Cases (with expected results and screenshots)**  
+![subpass](https://user-images.githubusercontent.com/79114701/170531842-bf6ddf3b-dafb-470c-8339-9e5cbd064bc1.jpg)  
+<br/>
+**Platform Support:**  
+Vulkan only.
+<br/>
+<br/>
+
 
 # Swapchain
+**Description**  
+The screen should animate between Red, Green, Blue colors. Below is a screenshot attached with the red color  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+![image2020-6-12_10-57-50](https://user-images.githubusercontent.com/79114701/170532202-7228fbec-3771-4a05-92d5-28d5908311dd.png)  
+<br/>
+<br/>
+
+
 
 # Texture
+**Description**  
+This sample shows a quad with a texture on it.  
+<br/>
+**Debug Menu**  
+_**UV Settings**_  
+**a)** UV offset - Modify the slider here to apply an offset to the texture UVs. The texture should move left/right (left slider) or up/down (right slider) depending on the slider.  
+**b)** UV scaling - Modify the slider here to apply a scale to the texture UVs.  
+<br/>
+_**Use Static Sampler **_  
+If you uncheck that it will allow you to pick various sampler settings like Clamp, Wrap, Mirror, Border, MirrorOnce. These settings are self explanatory in the sense that Clamp will clamp the uvs, Wrap will wrap them, e tc. Try and pick one setting and play with the uv offset sliders to ensure they are all working.  
+<br/>
+_**Test Cases (with expected results and screenshots)**_  
+![image2020-6-12_10-46-12](https://user-images.githubusercontent.com/79114701/170532946-ca678667-4163-447c-8c20-44dcd5781e6d.png)  
+<br/>
+<br/>
+
 
 # Texture3d
+**Description**  
+The Texture3d sample will test the RHI support for 3D images. Atom's RHI consists of two structures to represent images, _**Image**_ and _**StreamingImage**_. This sample specifically tests the 3D image support for the _**Image**_ structure.  
+<br/>
+This sample has a list of bullets, which represent the image that displayed in the middle. The image will change according to which bullet is selected.  
+<br/>
+**Test Cases**  
+![texture3d_high](https://user-images.githubusercontent.com/79114701/170533238-e07abf34-6680-433f-9ac8-698e8d8e2e4d.gif)  
+<br/>
+**Platform Support**  
+Vulkan, DX12 (Need to confirm more platforms)  
+<br/>  
+
 
 # TextureArray
+**Description**  
+The TextureArray sample will test the RHI support for image array descriptors, and sampling them with an uniform index,  which is set by the host. The sample will cycle through 8 textures in a fixed interval and repeats when it reaches the 8th image.  
+<br/>
+**Test Cases**  
+![texturearray_high](https://user-images.githubusercontent.com/79114701/170533447-7d19f06b-2451-463a-8579-a9aa7d0b7920.gif)  
+<br/>
+Platform Support  
+Vulkan, DX12 (Need to confirm more platforms)  
+<br/>  
+
+
 
 # TextureMap Testing 
+**Description**  
+All Texture Type functionality testing:  
+<br/> 
+Texture1D  
+Texture1DArray    
+Texture2DArray  
+TextureCube  
+TextureCubeArray  
+Texture3D  
+<br/> 
+First it render to different type of texture, with sine function of time. Then it sample from each texture and render to screen.  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+From left to right: 1d, 1d array, 2d array, cubemap, cubemp array, 3d  
+![cubemap](https://user-images.githubusercontent.com/79114701/170533883-b99d383b-330d-45a4-bc9b-f789dfa8936c.gif)  
+<br/>  
+
 
 # Triangle
+**Description**  
+This sample renders and animates a triangle on screen  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+![image2020-6-12_10-39-41](https://user-images.githubusercontent.com/79114701/170534076-72744484-9f5b-4494-8f42-1067691a0746.png)  
+<br/>  
 
 # TriangleConstantBuffer
+**Description**  
+All the triangles on screen should be animating in a wavy manner.  
+<br/>
+**Test Cases (with expected results and screenshots)**  
+![image2020-6-12_10-43-59](https://user-images.githubusercontent.com/79114701/170534231-243eeb6c-76dd-4a42-a230-4697116ba78b.png)  
+<br/>  
