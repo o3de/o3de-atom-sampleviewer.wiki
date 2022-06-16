@@ -453,7 +453,6 @@ Tested Vulkan and D3D12 on AMD and Nvidia hardware
 # MultiRenderPipeline
 **Description**
 This sample creates two RPI render pipelines (with same template) for one RPI scene with some features enabled for the scene. It's used to verify features could work properly with more than one render pipeline.  
-
 The second render pipeline may use the same main camera as first render pipeline or use another camera.  
 <br/>
 **Screenshots**  
@@ -470,22 +469,15 @@ There are some options can be toggled on/off in the menus in the sidebar.
 <br/>
 _**Second RenderPipeline**_  
 _Enable second pipeline._ This is to create a second render pipeline for the scene in a second window. When click it again, it will close the second window as well as remove and delete the second render pipeline.  
-
 _Use second camera._ When it's unchecked (default), the second render pipeline will use the same camera as the first render pipeline and you will see the same rendering result in both windows. Check it to create a different camera and used it for the second render pipeline.  
 <br/>
 _**Features**_
 This includes a list of features can be enable/disabled for current scene. The list might be extended in the feature when there are more features are added.  
-
 This it for user to identify individual features and see if they function properly in each render pipeline. Usually the feature should function normal when the second render pipeline is disabled.  
-
 _Enable Depth of Field._ Enable or disable depth of field for the first camera. Note: the second camera shouldn't be effected by this option.  
-
 _Add/Remove Directional Light._ This is to add or remove a directional light in the scene. This directional light casts shadows.  
-
 _Add/Remove Spot Light._ This is to add or remove a directional light in the scene. This directional light casts shadows.  
-
 _Enable Skybox._ This is to enable or disable skybox for the scene.  
-
 _Add/Remove IBL._ This is to add or remove an Image Base Lighting to the scene which will light the objects in the scene.  
 <br/>
 **Test Cases**  
@@ -494,36 +486,28 @@ Start sample with second render pipeline on. The two windows should have same ou
 <br/>
 Test Case 2: Compare features with same camera  
 Enable second render pipeline. And keep 'Use second camera' unchecked.  
-
 Turn on and off each features in 'Features' menu.  
-
 The output of each window should be same.  
 <br/>
 Test Case 3: Compare features with different cameras  
 Enable second render pipeline. And check 'Use second camera' option.  
-
 Turn on and off each features in 'Features' menu.  
-
 When 'Depth of Filed' is enabled, the first window should have depth of field enabled, but the second window shouldn't have any depth of field.  
-
 For the spot light and directional light, it should have same effect with the lighting one different objects and also have generating shadows.  
 <br/>
 **Automation**  
 N/A ATM - In the feature, we may capture screenshots for the two render pipelines (when they are using same camera) with different feature on and compare them.  
-
 **Platform Support**  
 Currently, we are using a second window for the render of second pipeline. This is not supported by mobile platforms and console platforms.  
-
 The supported platforms are: PC with DX12; PC with Vulkan.  
-
 This sample may still run with other unsupported platforms. But there will be only one window.  
 <br/>
 <br/>
 
+
 # MultiScene
 **Description**  
 The MultiScene sample creates two RPI scene with different content in each scene and there are two windows can render each of them independently.  
-
 This sample is for validating feature graphics work properly in two separated scenes.  
  <br/>
 **Screenshots**  
@@ -535,13 +519,10 @@ Screenshot2 Second window which renders second scene
 <br/>
 **Debug Menu**  
 This is a button in 'Multi Scene Panel' to toggle on/off the second window.  
-
 **Test Cases**  
 Currently, there is no specific control for this sample. We just need to make sure this sample run with supported platforms without issues.  
-
 **Automation**  
 This sample can be run directly with command line -sample RPI/MultiScene.  
-
 **Platform Support**  
 The second window will only open on Windows (both DX12 and Vulkan), Linux and Mac.  
 <br/>
@@ -567,6 +548,9 @@ Secondary View Contents
 Should run on PC DX12, PC Vulkan, & Mac.  
 <br/>
 <br/>
+
+
+# Readback
 
 
 
@@ -660,13 +644,9 @@ This should work on all platforms
 # StreamingImage
 **Description**  
 StreamingImage sample can be accessed by using BaseViewer's Samples → RPI/StreamingImage menu.  
-
 In Atom, immutable textures which are usually created from asset files converted by image files are called streaming image. They usually contains mipmap data which can be streaming in after the textures are created and used at runtime. In Atom's RPI library, StreamingImage represents on streaming image object and StreamingImageAsset is the asset type for streaming image.  
-
 This StreamingImage sample is to test, profile and visualize streaming image's streaming process as well as testing the streaming image's hot reloading function.  
-
 This sample does:  
-
 1 Load, create, stream and render some images which include power-of-two (POT) sizes and non-power-of-two (NPOT) sizes.  
 2 Create two 3d images and render them on screen.  
 3 StreamingImage hot reloading test.  
@@ -680,21 +660,15 @@ Screenshot 2. 3d image view.
 <br/>
 _**Streamed Images**_
 There are 40 images will be loaded from StreamingImageAsset and created when sample started. After the images are created, their high level mipmaps will be streamed in.  
-
 The are also rendered on the screen when they are created even before all the mips are streamed in. There is time and memory profile data will be shown in the Streaming Profile menu in the side bar. Check the Debug Menu section for details.  
-
 The files of these images are located under \dev\BaseViewer\Textures\Streaming folder. The first 36 image files are streaming0.dds~streaming5.dds. And these files have POT sizes. The rest 4 image files are streaming0.png~streaming3.png. These files have NPOT sizes.  
-
 The layout of how each image is rendered on the screen:  
 ![image2020-6-12_12-31-17](https://user-images.githubusercontent.com/79114701/170798169-0b6520ad-3806-4d64-8139-98e28f5cfb61.png)  
 <br/>
 _**3D images**_
 This sample creates two 3d images and render them on the screen when "3d image view" is turned on by using "View 3d Images" button in side bar menu.  
-
 The first images contains 7 slices which each slice are copied from 2d images which are created from file and have same sizes.  
-
 The second images contains 3 slices which are single color images.  
-
 The render of these two 3d images are render each of its slices on the screen.  
 <br/>
 _**StreamingImage Hot Reloading Test**  _
@@ -706,49 +680,34 @@ This example has a side bar menu with some controls over the example.
 <br/>
 _**Image type view**_  
 The button under this section can switch the current display between render streamed images (default) or 3d images.  
-
 _**Hot Reload Test**_  
 The button "Switch texture" will copy streaming3.dds or streaming11.dds to reloadtest.dds by turns. Once the button is clicked, the reloadtest.dds rendered on the screen will be updated after few seconds.  
-
 _**Streaming Profile**_  
 The section provides some information about the image streaming process.  
-
 _**Streaming Image Count**_  
 The total number of images which are loaded and streamed in when start this sample.  
-
 _**Load and Create Images**_  
 The total time of load all the image assets (which are required by creating the StreamingImage objects) and create StreamingImage objects. This doesn't include the time of loading images' high resolution mipmaps which are not required for creating StreamingImage objects.  
-
 _**Create Images **_  
 The total time of creating StreamingImage objects only. This time is included in 'Load and Create Images'.  
-
 _**Streaming Image Mips**_ 
 The total time of streaming in all the mipmaps of all the images. This includes the time of load image mipmap assets from disk to cpu memory then upload them from cpu memory to gpu memory.  
-
 _**Initial Image Memory**_
 The total memory of the StreamingImages after they are created. This doesn't include the high resolution mipmaps. (Note: due to the NPOT images which don't have mipmaps, this number is larger than it usually be)  
-
 _**Final Image Memory**_
 The total memory of all the StreamingImages after all their mipmaps are streamed in.  
 <br/>
 **Test Cases**  
 _**Test Case 1: Start sample**_  
 Start the RPI/Streaming Image sample and there shouldn't be any errors or warnings.  
-
 The screen should look like the screenshot 1 after the example started and all images loaded.  
-
 _**Test Case 2: Display 3d Images**_  
 Click the "View 3D images" button under Image Type View menu in side bar.  
-
 The screen should be same as screenshot 2 and the Button's text changed to "View Streamed Images".  
-
 Click the same button again, the screen will change back to the screenshot 1.  
-
 _**Test Case 3: StreamingImage Hot Reloading**_  
 Click "Switch texture" button.  
-
 Wait for few seconds and the image for reloadtest.dds on the screen should be changed.  
-
 Repeat the process, the image will be switching between these two images:  
 ![image2020-6-12_11-53-55](https://user-images.githubusercontent.com/79114701/170798463-1b796dfd-8007-404d-aa1e-3f61b532a5ae.png)  
 <br/>
