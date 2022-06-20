@@ -59,6 +59,11 @@ Override multiscattering on the material to be on or off. (this really should be
 ![image2020-12-9_14-39-53](https://user-images.githubusercontent.com/79114701/168167882-bed4ec84-4ea3-4476-a95b-75641596b593.png)  
 The "Reveal Sidebar" button the top-left opens a sidebar that allows the material and model to be chosen. By default, a sphere with the illuminant material is used.  
 <br/> 
+
+
+
+
+
 # Bloom
 **Description**  
 This example demonstrates the basic functionality of bloom post processing component.  
@@ -72,6 +77,7 @@ Bloom disabled:
 Bloom enabled:
 ![Capturebs2](https://user-images.githubusercontent.com/79114701/168174097-612db8f8-eba6-40cd-b122-c694c11e0b7f.PNG)  
 <br/>
+
 
 
 # Checkerboard
@@ -203,7 +209,7 @@ The sample consists of two scenes: Cornell Box and Bistro.
 The sample has a number of controls for adjusting the diffuse probes and lights in the scene.  
 ![DiffuseGI Sample Sidebar](https://user-images.githubusercontent.com/79114701/170112834-81bf90fd-bdd3-43c1-a747-8149d4ee5437.png)  
 <br/>
-**_Scene_ **- This controls the currently displayed scene in the sample, either Cornell Box or Bistro.  
+**_Scene_**- This controls the currently displayed scene in the sample, either Cornell Box or Bistro.  
 <br/>
 **_Enable Diffuse GI_** - Enables or Disables the diffuse global illumination.  When disabled the scene will be rendered with direct lights only.
 <br/> 
@@ -323,6 +329,9 @@ As shown in the video below...
 2. Observe the orbiting light.  
 3. Rotate the camera and observe the terrain looks good, the cube is intersecting the terrain, deeper parts of the terrain disappear as they are occluded by closer higher parts of the terrain.  
 https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4  
+<br/>
+<br/>
+<br/>
 <br/>
 4. Change to Spot Light. The results should be similar to the Directional Light but looks like a spot light of course.  
 5. Turn off auto-rotation. The light should stop in a fixed position.  
