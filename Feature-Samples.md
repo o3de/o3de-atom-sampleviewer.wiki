@@ -328,7 +328,7 @@ As shown in the video below...
 1. First increase the Factor value so you can see the depth effect really well.
 2. Observe the orbiting light.
 3. Rotate the camera and observe the terrain looks good, the cube is intersecting the terrain, deeper parts of the terrain disappear as they are occluded by closer higher parts of the terrain.
-https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4  
+https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4
 <br/>
 4. Change to Spot Light. The results should be similar to the Directional Light but looks like a spot light of course.
 <br/>
