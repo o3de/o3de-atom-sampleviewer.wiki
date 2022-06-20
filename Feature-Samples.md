@@ -331,8 +331,11 @@ As shown in the video below...
 https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4  
 <br/>
 4. Change to Spot Light. The results should be similar to the Directional Light but looks like a spot light of course.
+<br/>
 5. Turn off auto-rotation. The light should stop in a fixed position.
+<br/>
 6. Drag the Direction slider. The light short rotate according to your input.
+<br/>
 7. Toggle Enable Parallax. You should see the effect turn off and on.
 https://user-images.githubusercontent.com/79114701/170117479-99f08485-4c32-4377-ab8d-7eedd2bbc635.mp4  
 <br/>
@@ -341,6 +344,7 @@ https://user-images.githubusercontent.com/79114701/170117506-23d800de-1850-4e72-
 <br/>
 9. (For the next couple steps, put the camera at a low angle; this will show the quality differences more clearly).
 * Cycle through each of the Algorithm options and notice the quality increase as you go down the list (the bottom 2-3 algorithms may show only a subtle difference between them).  
+<br/>
 * Cycle through each of the Quality levels and notice the quality increase as you go down the list.  
 10. Try dragging each of the Plane Setting sliders to some non-default position and observe changes in the shape, size, and orientation of the terrain. The important thing to look for here is unnatural distortions (if it doesn't look wildly broken, it's probably working right).  
 https://user-images.githubusercontent.com/79114701/170117590-dcdeb558-c0e9-47c6-abe2-ed3446fa4924.mp4  
