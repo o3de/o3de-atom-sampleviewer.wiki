@@ -2,15 +2,12 @@
 
 **Description**
 Atom has several different area light types available. Area lights provide a more realistic lighting result than purely punctual lights.
-
 * _**Spherical Light**_ - Light being emitted from a sphere of some radius  
 * _**Disk Light**_ - Light emitted from a arbitrarily oriented 2D circle of some radius. Can emit from one side or both.  
 * **_Capsule Light_** - Light emitted from a tube/cylinder with spherical end-caps. Controlled by end points plus a radius.  
 * _**Quad Light**_ - Light emitted from an  arbitrarily oriented 2D rectangle of some width and height. Can emit from one side or both. Quad lights have two rendering methods - a cheap approximation, and a more expensive and accurate version using linearly transformed cosines.  
-
 The area light sample allows you to setup a light and test it against any model and material. Multiple instances can quickly be created to test against a variety of metalness and roughness values since these impact the lighting result the most.
 ![image2020-12-9_14-42-10](https://user-images.githubusercontent.com/79114701/168164054-0e24a05d-8730-4ff7-a3a2-5ce7b3128fca.png)
-
 **Sample Menu:**  
 <br/>
 **Mesh Settings**  
@@ -31,7 +28,6 @@ _**Position Offset**_ - The light is by default placed slightly above the mesh, 
 ![image2020-12-9_14-44-30](https://user-images.githubusercontent.com/79114701/168164511-85dbdda3-c2be-4e08-a0e1-62b6185860d8.png)  
 _**Radius**_ - The radius of the sphere.
 <br/>
-
 **Disk Type**  
 ![image2020-12-9_14-45-37](https://user-images.githubusercontent.com/79114701/168164628-5a960c21-e7dd-4886-90a2-6ef7d3129719.png)
 _**X Rotation**_ - Rotation on the x axis.  
@@ -62,11 +58,9 @@ Override multiscattering on the material to be on or off. (this really should be
 ![image2020-12-9_14-39-53](https://user-images.githubusercontent.com/79114701/168167882-bed4ec84-4ea3-4476-a95b-75641596b593.png)  
 The "Reveal Sidebar" button the top-left opens a sidebar that allows the material and model to be chosen. By default, a sphere with the illuminant material is used.  
 <br/> 
-
 # Bloom
 **Description**  
 This example demonstrates the basic functionality of bloom post processing component.  
-
 **Debug Menu**  
 ![Capturebsa](https://user-images.githubusercontent.com/79114701/168172818-81b25956-7bed-4a3f-a366-1f45484b24d5.png)  
 <br/>
@@ -96,11 +90,9 @@ The checkerboard render pipeline was modified from MainPipeline with several cha
 
 
 # DepthOfField
-
 **Description**  
 This example shows depth of field in a simple scene.  
 <br/>  
-
 **Debug Menu**  
 You can check the details of each parameters here.  
 NW: Will add this info later, after I get all the other pages in.  
@@ -141,7 +133,7 @@ The figure shows Quality Level = 0 (left) and 1 (right).
 ![DOF_BaseViewer_4](https://user-images.githubusercontent.com/79114701/170111082-0b4aa4d6-70f2-44df-8bbb-7a65a771e7f9.jpg)  
 ![DOF_BaseViewer_1](https://user-images.githubusercontent.com/79114701/170111107-00fea45a-c4e4-44e8-ac1c-cbbc30a8e2f6.jpg)  
 <br/>
-**Aperture F**  
+_**Aperture F**  _
 Check that the blur size changes when modifying the Aperture F value.  
 <br/>
 The figure shows Aperture F = 0.0, 0.5 and 1.0.  
@@ -329,25 +321,21 @@ As shown in the video below...
 1. First increase the Factor value so you can see the depth effect really well.  
 2. Observe the orbiting light.  
 3. Rotate the camera and observe the terrain looks good, the cube is intersecting the terrain, deeper parts of the terrain disappear as they are occluded by closer higher parts of the terrain.  
-
 https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4  
 <br/>
 4. Change to Spot Light. The results should be similar to the Directional Light but looks like a spot light of course.  
 5. Turn off auto-rotation. The light should stop in a fixed position.  
 6. Drag the Direction slider. The light short rotate according to your input.  
 7. Toggle Enable Parallax. You should see the effect turn off and on.  
-
 https://user-images.githubusercontent.com/79114701/170117479-99f08485-4c32-4377-ab8d-7eedd2bbc635.mp4  
 <br/>
 8. Toggle Enable PDO. The terrain itself should still appear to have depth, but there won't be any shadows cast inside the terrain, and the cube and its shadow will look like they are floating above the terrain.  
-
 https://user-images.githubusercontent.com/79114701/170117506-23d800de-1850-4e72-9d6d-745e82c797b1.mp4  
 <br/>
 9. (For the next couple steps, put the camera at a low angle; this will show the quality differences more clearly).  
 * Cycle through each of the Algorithm options and notice the quality increase as you go down the list (the bottom 2-3 algorithms may show only a subtle difference between them).  
 * Cycle through each of the Quality levels and notice the quality increase as you go down the list.  
 10. Try dragging each of the Plane Setting sliders to some non-default position and observe changes in the shape, size, and orientation of the terrain. The important thing to look for here is unnatural distortions (if it doesn't look wildly broken, it's probably working right).  
-
 https://user-images.githubusercontent.com/79114701/170117590-dcdeb558-c0e9-47c6-abe2-ed3446fa4924.mp4  
 <br/>
 **Platform Support**  
