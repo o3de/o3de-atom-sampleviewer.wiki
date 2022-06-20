@@ -338,10 +338,9 @@ https://user-images.githubusercontent.com/79114701/170117479-99f08485-4c32-4377-
 8. Toggle Enable PDO. The terrain itself should still appear to have depth, but there won't be any shadows cast inside the terrain, and the cube and its shadow will look like they are floating above the terrain.
 https://user-images.githubusercontent.com/79114701/170117506-23d800de-1850-4e72-9d6d-745e82c797b1.mp4  
 9. (For the next couple steps, put the camera at a low angle; this will show the quality differences more clearly).
-
-* Cycle through each of the Algorithm options and notice the quality increase as you go down the list (the bottom 2-3 algorithms may show only a subtle difference between them).  
+A) Cycle through each of the Algorithm options and notice the quality increase as you go down the list (the bottom 2-3 algorithms may show only a subtle difference between them).  
 <br/>
-* Cycle through each of the Quality levels and notice the quality increase as you go down the list.  
+B)  Cycle through each of the Quality levels and notice the quality increase as you go down the list.  
 10. Try dragging each of the Plane Setting sliders to some non-default position and observe changes in the shape, size, and orientation of the terrain. The important thing to look for here is unnatural distortions (if it doesn't look wildly broken, it's probably working right).  
 https://user-images.githubusercontent.com/79114701/170117590-dcdeb558-c0e9-47c6-abe2-ed3446fa4924.mp4  
 <br/>
