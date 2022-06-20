@@ -337,8 +337,8 @@ https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-
 https://user-images.githubusercontent.com/79114701/170117479-99f08485-4c32-4377-ab8d-7eedd2bbc635.mp4  
 8. Toggle Enable PDO. The terrain itself should still appear to have depth, but there won't be any shadows cast inside the terrain, and the cube and its shadow will look like they are floating above the terrain.
 https://user-images.githubusercontent.com/79114701/170117506-23d800de-1850-4e72-9d6d-745e82c797b1.mp4  
-<br/>
 9. (For the next couple steps, put the camera at a low angle; this will show the quality differences more clearly).
+<br/>
 * Cycle through each of the Algorithm options and notice the quality increase as you go down the list (the bottom 2-3 algorithms may show only a subtle difference between them).  
 <br/>
 * Cycle through each of the Quality levels and notice the quality increase as you go down the list.  
