@@ -342,7 +342,6 @@ A) Cycle through each of the Algorithm options and notice the quality increase a
 B)  Cycle through each of the Quality levels and notice the quality increase as you go down the list.  
 10. Try dragging each of the Plane Setting sliders to some non-default position and observe changes in the shape, size, and orientation of the terrain. The important thing to look for here is unnatural distortions (if it doesn't look wildly broken, it's probably working right).
 https://user-images.githubusercontent.com/79114701/170117590-dcdeb558-c0e9-47c6-abe2-ed3446fa4924.mp4  
-<br/>
 **Platform Support**  
 Should be able to run on all platform.  
 <br/>  
