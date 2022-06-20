@@ -6,6 +6,7 @@ Atom has several different area light types available. Area lights provide a mor
 * _**Disk Light**_ - Light emitted from a arbitrarily oriented 2D circle of some radius. Can emit from one side or both.  
 * **_Capsule Light_** - Light emitted from a tube/cylinder with spherical end-caps. Controlled by end points plus a radius.  
 * _**Quad Light**_ - Light emitted from an  arbitrarily oriented 2D rectangle of some width and height. Can emit from one side or both. Quad lights have two rendering methods - a cheap approximation, and a more expensive and accurate version using linearly transformed cosines.  
+
 The area light sample allows you to setup a light and test it against any model and material. Multiple instances can quickly be created to test against a variety of metalness and roughness values since these impact the lighting result the most.
 ![image2020-12-9_14-42-10](https://user-images.githubusercontent.com/79114701/168164054-0e24a05d-8730-4ff7-a3a2-5ce7b3128fca.png)
 **Sample Menu:**  
