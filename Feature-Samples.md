@@ -335,7 +335,7 @@ https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-
 <br/>
 4. Change to Spot Light. The results should be similar to the Directional Light but looks like a spot light of course.  
 5. Turn off auto-rotation. The light should stop in a fixed position.  
-6. Drag the Direction slider. The light short rotate according to your input.  
+6. Drag the Direction slider. The light short rotate according to your input.    
 7. Toggle Enable Parallax. You should see the effect turn off and on.  
 https://user-images.githubusercontent.com/79114701/170117479-99f08485-4c32-4377-ab8d-7eedd2bbc635.mp4  
 <br/>
