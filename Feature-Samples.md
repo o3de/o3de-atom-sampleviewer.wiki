@@ -490,13 +490,11 @@ The test pattern texture can be interpreted as being in several different color 
 <br/>
 sRGB color spaces - https://en.wikipedia.org/wiki/SRGB  
 <br/>
-* sRGB - This is a perceptual space that many people are used to working with roughly corresponding to a gamma of 2.2. 1.0 represents white, and 0.5 represents medium gray.  
-* Linear sRGB - Uses the same color primaries as sRGB, but without the gamma curve.  
-<br/>
-ACES color spaces - https://en.wikipedia.org/wiki/Academy_Color_Encoding_System  
-<br/>
-* ACEScg - This is our working space, so no actual color transformation takes place in this mode - the color values from the texture are interpreted as-is. ACEScg is the recommended working space for use with rendering.  
+* sRGB - This is a perceptual space that many people are used to working with roughly corresponding to a gamma of 2.2. 1.0 represents white, and 0.5 represents medium gray.
+* Linear sRGB - Uses the same color primaries as sRGB, but without the gamma curve.
+* ACEScg - This is our working space, so no actual color transformation takes place in this mode - the color values from the texture are interpreted as-is. ACEScg is the recommended working space for use with rendering.
 * ACES2065 - This is the "standard" ACES color space using the AP0 primaries and recommended for long term storage of image data.
+ACES color spaces - https://en.wikipedia.org/wiki/Academy_Color_Encoding_System
 <br/>  
 
 # Transparency  
