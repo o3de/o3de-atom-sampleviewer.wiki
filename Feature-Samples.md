@@ -446,8 +446,8 @@ The SSAO sample lists the following options in it's ImGui menu:
 * Blur Strength: How strong of a blur to apply to the SSAO. Weaker values will result in a sharper albeit more noisy image.  
 * Blur Sharpness: The SSAO blur tries to respect geometric edges to avoid smearing the SSAO across edges or objects. Increasing this value will result in a sharper looking blur, whereas decreasing it will result in a softer looking SSAO blur.  
 * Blur Edge Threshold: An edge threshold can be specified for the blur to ignore depth changes of a certain value. This has the most effect at small values.  
-* Enable Downsample: Whether to downsample the depth buffer and perform SSAO and blur on the downsampled result before upsampling. This is an optimization that results in less detailed SSAO.  
-<br/>
+* Enable Downsample: Whether to downsample the depth buffer and perform SSAO and blur on the downsampled result before upsampling. This is an optimization that results in less detailed SSAO.
+
 **Test Cases**  
 The sample should load the Bistro level and display SSAO similar to the image above. Each of the above listed parameters when modified should have the described effect.  
 <br/>
