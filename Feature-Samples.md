@@ -451,7 +451,8 @@ The SSAO sample lists the following options in it's ImGui menu:
 **Test Cases**  
 The sample should load the Bistro level and display SSAO similar to the image above. Each of the above listed parameters when modified should have the described effect.  
 <br/>
-Automation: There is no automated screenshot for SSAO yet but one will be added in the near future.  
+**Automation **
+There is no automated screenshot for SSAO yet but one will be added in the near future.  
 <br/>
 
 
