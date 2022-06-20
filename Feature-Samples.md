@@ -134,7 +134,7 @@ The figure shows Quality Level = 0 (left) and 1 (right).
 ![DOF_BaseViewer_4](https://user-images.githubusercontent.com/79114701/170111082-0b4aa4d6-70f2-44df-8bbb-7a65a771e7f9.jpg)  
 ![DOF_BaseViewer_1](https://user-images.githubusercontent.com/79114701/170111107-00fea45a-c4e4-44e8-ac1c-cbbc30a8e2f6.jpg)  
 <br/>
-_**Aperture F**  _
+_**Aperture F**_  
 Check that the blur size changes when modifying the Aperture F value.  
 <br/>
 The figure shows Aperture F = 0.0, 0.5 and 1.0.  
