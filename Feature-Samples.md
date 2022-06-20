@@ -323,22 +323,17 @@ The different Quality levels control the number of iterations used to evaluate t
 Run the script  parallaxtest.bv.luac  
 <br/>
 **Manual**  
+https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4  
+
 As shown in the video below...  
-<br/>  
 1. First increase the Factor value so you can see the depth effect really well.
 2. Observe the orbiting light.
 3. Rotate the camera and observe the terrain looks good, the cube is intersecting the terrain, deeper parts of the terrain disappear as they are occluded by closer higher parts of the terrain.
-https://user-images.githubusercontent.com/79114701/170117456-5bdb1ce4-4f62-4dae-a10c-2204b125a810.mp4
-<br/>
 4. Change to Spot Light. The results should be similar to the Directional Light but looks like a spot light of course.
-<br/>
 5. Turn off auto-rotation. The light should stop in a fixed position.
-<br/>
 6. Drag the Direction slider. The light short rotate according to your input.
-<br/>
 7. Toggle Enable Parallax. You should see the effect turn off and on.
 https://user-images.githubusercontent.com/79114701/170117479-99f08485-4c32-4377-ab8d-7eedd2bbc635.mp4  
-<br/>
 8. Toggle Enable PDO. The terrain itself should still appear to have depth, but there won't be any shadows cast inside the terrain, and the cube and its shadow will look like they are floating above the terrain.
 https://user-images.githubusercontent.com/79114701/170117506-23d800de-1850-4e72-9d6d-745e82c797b1.mp4  
 <br/>
