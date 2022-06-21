@@ -684,7 +684,7 @@ _**Streamed Images**_
 There are 40 images will be loaded from StreamingImageAsset and created when sample started. After the images are created, their high level mipmaps will be streamed in.  
 <br/>
 The are also rendered on the screen when they are created even before all the mips are streamed in. There is time and memory profile data will be shown in the Streaming Profile menu in the side bar. Check the Debug Menu section for details.  
-The files of these images are located under \dev\BaseViewer\Textures\Streaming folder. The first 36 image files are streaming0.dds~streaming5.dds, and these files have POT sizes. The rest of the 4 image files are streaming0.png~streaming3.png. These files have NPOT sizes.  
+The files of these images are located under \dev\BaseViewer\Textures\Streaming folder. The first 36 image files are streaming0.dds - streaming5.dds, and these files have POT sizes. The last 4 image files are streaming0.png~streaming3.png. These files have NPOT sizes.  
 <br/>
 The layout of how each image is rendered on the screen:  
 ![image2020-6-12_12-31-17](https://user-images.githubusercontent.com/79114701/170798169-0b6520ad-3806-4d64-8139-98e28f5cfb61.png)  
@@ -695,7 +695,7 @@ The first images contains 7 slices which each slice are copied from 2d images wh
 The second images contains 3 slices which are single color images.  
 The render of these two 3d images are render each of its slices on the screen.  
 <br/>
-_**StreamingImage Hot Reloading Test**  _
+_**StreamingImage Hot Reloading Test**_  
 The sample initially loads an image reloadtest.dds and render it on the screen (the top left image in default view). When user click the "Switch Texture" button in the side bar menu, it will overwrite reloadtest.dds by using streaming3.dds or streaming11.dds. Because of this overwrite, AccessProcessor (AP) will detect file change with reloadtest.dds and reprocess this file. Once the BaseViewer receives the asset changed event from AP, the sample will create the StreamingImage and the reloadtest.dds rendered on the screen will be updated.  
 <br/>
 **Debug Menu**  
