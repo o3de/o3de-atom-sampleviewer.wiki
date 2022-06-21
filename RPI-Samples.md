@@ -154,7 +154,7 @@ _**Mass submit single triangles**_
 ![120KTriangleDraws](https://user-images.githubusercontent.com/79114701/170783005-336bed6d-acc9-46c1-8679-ebea8acbe45c.png)  
 This test submits 120K DrawTriangle calls to build up the plane.  
 <br/>
-_**Single Colored Opaque and Translucent Triangles**_
+_**Single Colored Opaque and Translucent Triangles**_  
 ![SingleTrianglesTransparentAndOpaque](https://user-images.githubusercontent.com/79114701/170783128-1a7459f2-3ea6-4531-8e0f-ba3fe26c1af2.png)  
 This test draws 2 rows of intermingled opaque and translucent triangles. One row is 8 calls to DrawTriangle and the other is made of 2 calls to DrawTriangles. Both rows should look the same and the translucent triangles shouldn't incorrectly draw over another triangle  
 <br/>
