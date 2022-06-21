@@ -238,29 +238,29 @@ Decals are a core feature and should run on all platforms that Atom can run on
 
 
 # DynamicDraw
-**Description**
+**Description**  
 This sample demonstrates how to create and initialize DynamicDrawContext and render several triangular pyramids with different render states by using the DynamicDrawContext.  
 
 The primitives rendered in this samples show render state change which include: face cull modes, primitive types, depth states and blend states. It also include drawing with different viewport.  
 <br/>
-**Debug Menu**
+**Debug Menu**  
 The DynamicDraw sample can be accessed by using BaseViewer's Samples→RPI/DynamicDraw menu.  
 <br/>
 On the example's sidebar menu there are several check boxes which are using to show/hide the draw call for certain render states.  
 <br/>
-CullMode::None. Renders a triangular pyramid without face culling when it's checked.  
+_**CullMode::None.**_ Renders a triangular pyramid without face culling when it's checked.  
 <br/>
-CullMode::Front. Renders a triangular pyramid with front face culling when it's checked.  
+_**CullMode::Front.**_ Renders a triangular pyramid with front face culling when it's checked.  
 <br/>
-CullMode::Back. Renders a triangular pyramid with back face culling when it's checked.  
+_**CullMode::Back.**_ Renders a triangular pyramid with back face culling when it's checked.  
 <br/>
-PrimitiveTopology::LineList. Renders a triangular pyramid using line lists when it's checked.  
+_**PrimitiveTopology::LineList.**_ Renders a triangular pyramid using line lists when it's checked.  
 <br/>
-Alpha Blend. Renders a triangular pyramid with alpha blend enabled when it's checked.  
+_**Alpha Blend.**_ Renders a triangular pyramid with alpha blend enabled when it's checked.  
 <br/>
-Alpha Additive. Renders a triangular pyramid with alpha blend enabled when it's checked. The blend mode is additive.  
+_**Alpha Additive.**_ Renders a triangular pyramid with alpha blend enabled when it's checked. The blend mode is additive.  
 <br/>
-Per Draw Viewport. Renders a triangular pyramid in a viewport over top left corner of the window when it's checked.  
+_**Per Draw Viewport.**_ Renders a triangular pyramid in a viewport over top left corner of the window when it's checked.  
 <br/>
 <br/>
 **Screenshots**
@@ -284,7 +284,7 @@ The sample should work on all platforms.
 <br/>
 
 # DynamicMaterialTest
-**Description**
+**Description**  
 This sample demonstrates that we can make multiple independent instances of a material, and update those material instances' properties in real time. These features are an important foundation for supporting gameplay scripts that update the appearance of objects.  
 <br/>
 All of the objects in this scene are using the same material asset, but they each have a unique instance of that material. (The objects could all share the same material instance, which is better for performance, but then their appearances could not change independently). There are a few different materials available for use. In each case, the material continually oscillates its appearance.  
@@ -313,9 +313,10 @@ _**Test Case 2 - Stress Test**_
 2 Navigate around to get a good view of the lattice of objects. The colors should all be oscillating as shown in the gifs above.  
 3 Gradually increase Lattice Width, Lattice Height, and/or Lattice Depth to push the system to its limits.  
 4 Watch for errors including:  
-> a. Errors, Warnings, or Asserts reported.  
-> b. No crashes.  
-> c. All objects continue to show the oscillating color behavior (see screenshot below for example failure case; notice the white objects).  
+> a. Errors, Warnings, or Asserts reported.
+> b. No crashes.
+> c. All objects continue to show the oscillating color behavior (see screenshot below for example failure case; notice the white objects).
+
 <br/>
 5 (I have been able to get all the way up to 20x20x20 without issues; I'm not sure whether that's possible on all hardware. The framerate was terrible though (smile))  
 <br/>
