@@ -755,7 +755,7 @@ We may add automation in the future to:
 _**Limitation**_  
 The Streaming image hot reloading function will only work with BaseViewer application but not BaseViewer launchers. This is because the hot reloading requires connection with AssetProcessor which launchers won't have the connections.  
 <br/>
-Platform Support  
+**Platform Support  **
 This example should work on any supporting platforms.  
 <br/>
 <br/>
