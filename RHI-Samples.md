@@ -217,7 +217,7 @@ The order is Red->Green->Blue->Black
 <br/>  
 
 # MultiThread
-**Description**
+**Description**  
 The purpose of this sample is to test support for multi-threaded command lists and evaluate performance numbers to ensure parallelization by the frame scheduler.  
 <br/>
 **Debug Menu**  
