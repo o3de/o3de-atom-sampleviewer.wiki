@@ -371,7 +371,7 @@ Checked with DX12 on Windows PC.
 
 
 # Stencil
-**Description**
+**Description**  
 This sample test the functionality of stencil buffer. First it render all color triangles with stencil buffer set to 1. Then it render white triangles using different stencil comparison functions, with stencil reference set to 1.  
 <br/>
 The operation is:
