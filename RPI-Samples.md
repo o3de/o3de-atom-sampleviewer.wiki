@@ -320,6 +320,7 @@ _**Test Case 2 - Stress Test**_
 > a. Errors, Warnings, or Asserts reported.  
 > b. No crashes.  
 > c. All objects continue to show the oscillating color behavior (see screenshot below for example failure case; notice the white objects).
+
 _**Note:**_ I have been able to get all the way up to 20x20x20 without issues; I'm not sure whether that's possible on all hardware. The framerate was terrible though :)
 <br/>
 ![image2020-12-16_14-4-26](https://user-images.githubusercontent.com/79114701/170793742-31160aef-bf6e-4eff-a031-9452e085b025.png)  
