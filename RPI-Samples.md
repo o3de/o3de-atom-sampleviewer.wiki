@@ -363,7 +363,7 @@ The HotReloadTest.shadervariantlist buttons will affect which shader variant is 
 Each source data file has an indicator that shows what the status of the asset in the Asset Processor: Missing, Queued, Compiling, Compiled, or Failed.  
 <br/>
 <br/>
-**Test Cases**
+**Test Cases**  
 Automated: Run the script [materialhotreloadtest.bv](http://materialhotreloadtest.bv/).luac  
 Manual: Click each button, wait until processing finishes, and you should see the viewport updated accordingly.  
 Expected screenshots are shown below.  
@@ -496,12 +496,12 @@ _Add/Remove IBL._ This is to add or remove an Image Base Lighting to the scene w
 _**Test Case 1: Start**_  
 Start sample with second render pipeline on. The two windows should have same output (screenshot1).  
 <br/>
-Test Case 2: Compare features with same camera  
+_**Test Case 2:**_ Compare features with same camera  
 Enable second render pipeline. And keep 'Use second camera' unchecked.  
 Turn on and off each features in 'Features' menu.  
 The output of each window should be same.  
 <br/>
-Test Case 3: Compare features with different cameras  
+_**Test Case 3:**_ Compare features with different cameras  
 Enable second render pipeline. And check 'Use second camera' option.  
 Turn on and off each features in 'Features' menu.  
 When 'Depth of Filed' is enabled, the first window should have depth of field enabled, but the second window shouldn't have any depth of field.  
@@ -509,6 +509,7 @@ For the spot light and directional light, it should have same effect with the li
 <br/>
 **Automation**  
 N/A ATM - In the feature, we may capture screenshots for the two render pipelines (when they are using same camera) with different feature on and compare them.  
+<br/>
 **Platform Support**  
 Currently, we are using a second window for the render of second pipeline. This is not supported by mobile platforms and console platforms.  
 The supported platforms are: PC with DX12; PC with Vulkan.  
