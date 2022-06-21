@@ -533,10 +533,13 @@ Screenshot2 Second window which renders second scene
 <br/>
 **Debug Menu**  
 This is a button in 'Multi Scene Panel' to toggle on/off the second window.  
+<br/>
 **Test Cases**  
 Currently, there is no specific control for this sample. We just need to make sure this sample run with supported platforms without issues.  
+<br/>
 **Automation**  
 This sample can be run directly with command line -sample RPI/MultiScene.  
+<br/>
 **Platform Support**  
 The second window will only open on Windows (both DX12 and Vulkan), Linux and Mac.  
 <br/>
@@ -577,10 +580,10 @@ This example shows how to use a render target as a texture for a mesh's material
 The RenderTargetTexture sample can be accessed by using AtomSampleViewer's Samples→RPI/RenderTargetTexture menu. The sample has a debug menu on the right side screen.  
 ![image2022-4-11_15-57-55](https://user-images.githubusercontent.com/79114701/170796680-117895b6-4d40-4dec-a4b2-67f9ee1c2f46.png)  
 <br/>
-_Next Frame:_ switch to render the next frame to the render target. The frame will be looping from 1 to 4  
-_Show Preview:_ show the preview of the render target at the left bottom of the screen.  
-_Update Per Second:_ the sample will switch to next frame automatically every one second.  
-_Current frame:_ the index of current frame. The value ranges between 1 to 4.  
+**_Next Frame:_** switch to render the next frame to the render target. The frame will be looping from 1 to 4  
+**_Show Preview:_** show the preview of the render target at the left bottom of the screen.  
+**_Update Per Second:_** the sample will switch to next frame automatically every one second.  
+**_Current frame:_** the index of current frame. The value ranges between 1 to 4.  
 <br/>
 **Screenshots**  
 Frame 1  
@@ -662,7 +665,9 @@ This should work on all platforms
 **Description**  
 StreamingImage sample can be accessed by using BaseViewer's Samples → RPI/StreamingImage menu.  
 In Atom, immutable textures which are usually created from asset files converted by image files are called streaming image. They usually contains mipmap data which can be streaming in after the textures are created and used at runtime. In Atom's RPI library, StreamingImage represents on streaming image object and StreamingImageAsset is the asset type for streaming image.  
+<br/>
 This StreamingImage sample is to test, profile and visualize streaming image's streaming process as well as testing the streaming image's hot reloading function.  
+<br/>
 This sample does:  
 1 Load, create, stream and render some images which include power-of-two (POT) sizes and non-power-of-two (NPOT) sizes.  
 2 Create two 3d images and render them on screen.  
@@ -677,8 +682,10 @@ Screenshot 2. 3d image view.
 <br/>
 _**Streamed Images**_
 There are 40 images will be loaded from StreamingImageAsset and created when sample started. After the images are created, their high level mipmaps will be streamed in.  
+<br/>
 The are also rendered on the screen when they are created even before all the mips are streamed in. There is time and memory profile data will be shown in the Streaming Profile menu in the side bar. Check the Debug Menu section for details.  
-The files of these images are located under \dev\BaseViewer\Textures\Streaming folder. The first 36 image files are streaming0.dds~streaming5.dds. And these files have POT sizes. The rest 4 image files are streaming0.png~streaming3.png. These files have NPOT sizes.  
+The files of these images are located under \dev\BaseViewer\Textures\Streaming folder. The first 36 image files are streaming0.dds~streaming5.dds, and these files have POT sizes. The rest of the 4 image files are streaming0.png~streaming3.png. These files have NPOT sizes.  
+<br/>
 The layout of how each image is rendered on the screen:  
 ![image2020-6-12_12-31-17](https://user-images.githubusercontent.com/79114701/170798169-0b6520ad-3806-4d64-8139-98e28f5cfb61.png)  
 <br/>
