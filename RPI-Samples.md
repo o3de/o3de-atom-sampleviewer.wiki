@@ -680,7 +680,7 @@ Screenshot 1. Streamed image view.
 Screenshot 2. 3d image view.  
 ![image2020-6-12_11-45-40](https://user-images.githubusercontent.com/79114701/170798134-022be7d2-ce0e-498d-945c-ad6a21fe6f40.png)  
 <br/>
-_**Streamed Images**_
+_**Streamed Images**_  
 There are 40 images will be loaded from StreamingImageAsset and created when sample started. After the images are created, their high level mipmaps will be streamed in.  
 <br/>
 The are also rendered on the screen when they are created even before all the mips are streamed in. There is time and memory profile data will be shown in the Streaming Profile menu in the side bar. Check the Debug Menu section for details.  
@@ -689,7 +689,7 @@ The files of these images are located under \dev\BaseViewer\Textures\Streaming f
 The layout of how each image is rendered on the screen:  
 ![image2020-6-12_12-31-17](https://user-images.githubusercontent.com/79114701/170798169-0b6520ad-3806-4d64-8139-98e28f5cfb61.png)  
 <br/>
-_**3D images**_
+_**3D images**_  
 This sample creates two 3d images and render them on the screen when "3d image view" is turned on by using "View 3d Images" button in side bar menu.  
 The first images contains 7 slices which each slice are copied from 2d images which are created from file and have same sizes.  
 The second images contains 3 slices which are single color images.  
@@ -712,7 +712,7 @@ _**Streaming Image Count**_
 The total number of images which are loaded and streamed in when start this sample.  
 _**Load and Create Images**_  
 The total time of load all the image assets (which are required by creating the StreamingImage objects) and create StreamingImage objects. This doesn't include the time of loading images' high resolution mipmaps which are not required for creating StreamingImage objects.  
-_**Create Images **_  
+_**Create Images**_  
 The total time of creating StreamingImage objects only. This time is included in 'Load and Create Images'.  
 _**Streaming Image Mips**_ 
 The total time of streaming in all the mipmaps of all the images. This includes the time of load image mipmap assets from disk to cpu memory then upload them from cpu memory to gpu memory.  
@@ -725,13 +725,16 @@ The total memory of all the StreamingImages after all their mipmaps are streamed
 _**Test Case 1: Start sample**_  
 Start the RPI/Streaming Image sample and there shouldn't be any errors or warnings.  
 The screen should look like the screenshot 1 after the example started and all images loaded.  
+<br/>
 _**Test Case 2: Display 3d Images**_  
 Click the "View 3D images" button under Image Type View menu in side bar.  
 The screen should be same as screenshot 2 and the Button's text changed to "View Streamed Images".  
 Click the same button again, the screen will change back to the screenshot 1.  
+<br/>
 _**Test Case 3: StreamingImage Hot Reloading**_  
 Click "Switch texture" button.  
 Wait for few seconds and the image for reloadtest.dds on the screen should be changed.  
+<br/>
 Repeat the process, the image will be switching between these two images:  
 ![image2020-6-12_11-53-55](https://user-images.githubusercontent.com/79114701/170798463-1b796dfd-8007-404d-aa1e-3f61b532a5ae.png)  
 <br/>
