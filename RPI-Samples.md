@@ -283,6 +283,8 @@ The sample should work on all platforms.
 <br/>
 <br/>
 
+
+
 # DynamicMaterialTest
 **Description**  
 This sample demonstrates that we can make multiple independent instances of a material, and update those material instances' properties in real time. These features are an important foundation for supporting gameplay scripts that update the appearance of objects.  
@@ -313,9 +315,9 @@ _**Test Case 2 - Stress Test**_
 2 Navigate around to get a good view of the lattice of objects. The colors should all be oscillating as shown in the gifs above.  
 3 Gradually increase Lattice Width, Lattice Height, and/or Lattice Depth to push the system to its limits.  
 4 Watch for errors including:  
-> a. Errors, Warnings, or Asserts reported.
-> b. No crashes.
-> c. All objects continue to show the oscillating color behavior (see screenshot below for example failure case; notice the white objects).
+> a. Errors, Warnings, or Asserts reported.  
+> b. No crashes.  
+> c. All objects continue to show the oscillating color behavior (see screenshot below for example failure case; notice the white objects).  
 
 <br/>
 5 (I have been able to get all the way up to 20x20x20 without issues; I'm not sure whether that's possible on all hardware. The framerate was terrible though (smile))  
@@ -363,6 +365,8 @@ Expected screenshots are shown below.
 <br/>
 ![image2020-12-7_21-3-1](https://user-images.githubusercontent.com/79114701/170794277-60d46f28-d0a5-49fa-88a4-3b74110abdd5.png)
 <br/>
+
+
 
 # Mesh
 **Description**  
@@ -452,6 +456,7 @@ Tested Vulkan and D3D12 on AMD and Nvidia hardware
 <br/>
 
 
+
 # MultiRenderPipeline
 **Description**
 This sample creates two RPI render pipelines (with same template) for one RPI scene with some features enabled for the scene. It's used to verify features could work properly with more than one render pipeline.  
@@ -507,6 +512,7 @@ This sample may still run with other unsupported platforms. But there will be on
 <br/>
 
 
+
 # MultiScene
 **Description**  
 The MultiScene sample creates two RPI scene with different content in each scene and there are two windows can render each of them independently.  
@@ -550,6 +556,7 @@ Secondary View Contents
 Should run on PC DX12, PC Vulkan, & Mac.  
 <br/>
 <br/>
+
 
 
 # Readback
