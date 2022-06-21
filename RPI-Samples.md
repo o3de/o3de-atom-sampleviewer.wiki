@@ -319,8 +319,8 @@ _**Test Case 2 - Stress Test**_
 4 Watch for errors including:  
 > a. Errors, Warnings, or Asserts reported.  
 > b. No crashes.  
-> c. All objects continue to show the oscillating color behavior (see screenshot below for example failure case; notice the white objects).  
-<br/>
+> c. All objects continue to show the oscillating color behavior (see screenshot below for example failure case; notice the white objects).
+
 5 I have been able to get all the way up to 20x20x20 without issues; I'm not sure whether that's possible on all hardware. The framerate was terrible though :)
 
 <br/>
@@ -340,6 +340,10 @@ None at this time.
 This should work on all platforms.  
 <br/>
 <br/>
+
+
+
+
 # MaterialHotReloadTest
 **Description**  
 This sample makes changes to source data files to test the hot-reload of material and shader assets. It works by copying data from txt files in BaseViewer\Materials\HotReloadTest\TestData, using them to create Atom source data files like .materialtype, .material, .shader, and .azsl files. A set of buttons provide a convenient way to trigger these data file changes. Just click one, wait for a few seconds, the Asset Processor will bake the updated data files, and you'll see the viewport refresh to show the latest material.  
@@ -615,6 +619,8 @@ All three meshes should be spinning.
 DX12, Vulkan and Metal  
 <br/>
 <br/>
+
+
 
 # SceneReloadSoakTest  
 **Description**  
