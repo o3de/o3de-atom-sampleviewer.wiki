@@ -15,8 +15,8 @@ Antialiased. It seems to be nice at a glance, but near-far relationship between 
 2. "Alpha Testing"  
 Non-antialiased, and near-far relationship is correct.  
 3. "Alpha Coverage"  
-Antialiased, and near-far relationship is correct.  
-<br/>
+Antialiased, and near-far relationship is correct.
+
 **Platform Support**  
 It was checked with DX12 and Vulkan on Windows OS PC.  
 It was not checked the other platform yet like macOS, iOS, and Android.  
