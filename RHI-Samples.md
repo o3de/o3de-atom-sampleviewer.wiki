@@ -139,7 +139,7 @@ Look for Rotating hexagons like the screenshot below. Both the hexagons should b
 
 
 # MSAA
-**Description**
+**Description**  
 This sample test rendering a simple triangle to a MSAA texture using different settings and resolving it to non MSAA swapchan image for presentation.  
 <br/>
 The example cycles through the following modes when detecting a mouse click:  
