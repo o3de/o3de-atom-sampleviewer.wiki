@@ -26,7 +26,7 @@ Ensure that none of the numbers are "wildly" out of bounds.
 All platforms should support displaying the profiler.
 
 
-# Culling Debug Window
+## Culling Debug Window
 
 **Description**  
 The Culling Debug Window lets you see what the culling system is doing in real time, as well as toggle some debugging variables.
