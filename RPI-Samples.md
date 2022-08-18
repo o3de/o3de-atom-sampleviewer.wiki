@@ -568,9 +568,28 @@ Should run on PC DX12, PC Vulkan, & Mac.
 
 
 
-# Readback
+# Readback  
 
+**Description**  
+This example shows how to use the readback feature. It creates a raster pass that renders a pattern to a texture, that texture is then readback to the host memory. Once the readback is complete, the texture is reuploaded to device memory to be shown on screen.  
 
+**Debug Menu**  
+The Readback sample can be accessed by using AtomSampleViewer's Samples→RPI/Readback menu.  
+Some options can be tweaked in the sidebar's menu.  
+ - **Width** change the width of the texture to be readback.  
+ - **Height** change the height of the texture to be readback.  
+
+To trigger the readback cycle, you must press the readback button in the sidebar.  
+Additionally, once a readback has been completed, the sidebar will show some information regarding the texture, such as its size, its format, and its size.  
+
+**Screenshots**  
+![Readback result](https://user-images.githubusercontent.com/1039134/185429083-4faf736b-38a1-4716-8fbb-430c919bf3e2.png)  
+
+**Automation**  
+The automation test for this sample is o3de-atom-sampleviewer/Scripts/ReadbackTest.bv.lua  
+
+**Platform Support**  
+The sample should work on all platforms.  
 
 # RenderTargetTexture
 **Description**  
